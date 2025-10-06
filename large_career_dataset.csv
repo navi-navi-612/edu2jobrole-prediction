@@ -1,0 +1,943 @@
+Degree,Specialization,CGPA,Skills,Job_Role
+M.Tech,Computer Science,8.6,"AWS,CSS,SQL,Project Management",Data Analyst
+BA,Physics,6.1,"Cloud Computing,AWS,Communication",Software Developer
+M.Com,Mechanical,8.5,"AWS,SolidWorks,Kubernetes,Python,Deep Learning,MongoDB",Sales Representative
+MCA,Civil,6.5,"SQL,R,PostgreSQL,MongoDB,Docker",Data Scientist
+B.Com,Data Science,6.4,"R,Git,MySQL,Statistics,C,Java",Product Manager
+BCA,Information Technology,9.0,"PostgreSQL,Kubernetes,Excel",Teacher
+B.Sc,Mathematics,7.2,"C,Deep Learning,Project Management,Azure,Excel",Marketing Manager
+BCA,Finance,8.4,"Angular,C++,AWS,JavaScript",Research Assistant
+MBA,Civil,6.2,"Cloud Computing,Tableau,CAD,Excel,Machine Learning",Mechanical Engineer
+B.Sc,Mechanical,8.6,"AutoCAD,CAD,MySQL,AWS,CSS",Consultant
+M.Tech,English Literature,6.2,"Machine Learning,Deep Learning,AutoCAD",Data Analyst
+MBA,Physics,8.1,"Leadership,Docker,Python,HTML,Kubernetes,PostgreSQL",Research Assistant
+M.Tech,Civil,7.5,"Python,Docker,Communication,Data Analysis,SQL,AutoCAD",Civil Engineer
+M.Com,Business Administration,6.7,"Deep Learning,Project Management,Leadership,Python,Angular",Consultant
+B.Tech,Information Technology,9.3,"Azure,C++,R,Tableau,C",AI Engineer
+B.Sc,Finance,7.7,"Docker,Leadership,AutoCAD,Cloud Computing",Business Analyst
+BCA,Physics,9.5,"SolidWorks,Leadership,HTML,Azure,AWS",Data Analyst
+MCA,Computer Science,8.1,"AWS,Python,C,C++",Product Manager
+M.Tech,Computer Science,9.0,"Communication,Azure,Kubernetes",Consultant
+M.Sc,Data Science,6.5,"Azure,PowerBI,MATLAB,Statistics,SQL,C++",Sales Representative
+MCA,Physics,7.4,"SQL,C++,CAD",Research Assistant
+M.Tech,Mechanical,6.7,"CSS,AutoCAD,Data Analysis,Kubernetes,Excel,HTML",Data Analyst
+B.Com,English Literature,9.0,"C++,Project Management,Python",Data Analyst
+M.Sc,Electronics,7.4,"Cloud Computing,CAD,C++,Deep Learning,PostgreSQL,Python",Marketing Manager
+BCA,English Literature,8.7,"AutoCAD,Problem Solving,Tableau,Machine Learning,Statistics",Civil Engineer
+M.Sc,Computer Science,8.0,"Angular,C++,PowerBI",DevOps Engineer
+B.Tech,Data Science,6.3,"C,Azure,CAD,HTML",Product Manager
+BA,Business Administration,6.1,"MATLAB,Leadership,Angular",Mechanical Engineer
+M.Sc,Finance,8.5,"Docker,CAD,CSS,React",Financial Analyst
+MCA,English Literature,9.3,"Excel,SQL,C",Business Analyst
+M.Com,Civil,6.5,"C,Azure,MySQL,Git,Deep Learning",Financial Analyst
+M.Com,Marketing,7.1,"Problem Solving,React,SQL",AI Engineer
+BCA,Information Technology,9.1,"Kubernetes,Git,Cloud Computing,Node.js",Business Analyst
+BCA,Data Science,7.7,"R,AutoCAD,Kubernetes",Data Scientist
+B.Tech,Mathematics,8.7,"Deep Learning,SolidWorks,Problem Solving,AutoCAD,Python",Web Developer
+M.Tech,Marketing,9.2,"MySQL,Problem Solving,Machine Learning",Sales Representative
+B.Sc,Computer Science,7.1,"MongoDB,Cloud Computing,Azure",Web Developer
+MCA,English Literature,8.0,"Machine Learning,Azure,Deep Learning,Data Analysis,MATLAB,Python",DevOps Engineer
+MCA,English Literature,9.3,"Kubernetes,Deep Learning,SQL,PostgreSQL",Data Scientist
+B.Com,Mechanical,6.7,"MongoDB,React,AWS,Leadership,Java,Node.js",Business Analyst
+MBA,Mathematics,7.0,"Kubernetes,MongoDB,Communication",Marketing Manager
+M.Com,Mathematics,9.3,"Docker,Data Analysis,JavaScript",Web Developer
+BA,Physics,7.2,"AutoCAD,Communication,HTML,PostgreSQL,Statistics",Mechanical Engineer
+B.Tech,Marketing,7.5,"MySQL,AutoCAD,C,Node.js",Research Assistant
+M.Tech,Marketing,9.2,"MATLAB,Angular,CAD,Git,Problem Solving",AI Engineer
+M.Sc,Physics,8.3,"Data Analysis,React,CAD,Python,Project Management,Machine Learning",Business Analyst
+MBA,English Literature,8.0,"Excel,SolidWorks,Cloud Computing,Communication,PowerBI",DevOps Engineer
+M.Tech,Civil,7.8,"R,Azure,React,AWS,Statistics",AI Engineer
+B.Tech,Computer Science,6.9,"C,Excel,MATLAB,Statistics,PostgreSQL,Azure",Marketing Manager
+M.Sc,Electronics,8.3,"SQL,AutoCAD,AWS",DevOps Engineer
+M.Com,Statistics,6.2,"HTML,Excel,CSS,Leadership",Research Assistant
+B.Com,Business Administration,8.9,"Problem Solving,SolidWorks,Deep Learning,PowerBI,Project Management,CSS",Product Manager
+BCA,English Literature,8.7,"Azure,Kubernetes,SolidWorks,C,Git,HTML",Mechanical Engineer
+MCA,Mathematics,9.1,"CSS,Machine Learning,AWS",Marketing Manager
+B.Sc,Marketing,6.7,"MATLAB,Node.js,Excel,Problem Solving,C++,SQL",Sales Representative
+MBA,English Literature,8.0,"PostgreSQL,PowerBI,Python",Teacher
+BCA,English Literature,7.4,"Project Management,Problem Solving,AWS,Tableau,Leadership,CSS",Sales Representative
+B.Com,Computer Science,7.4,"Deep Learning,Excel,CSS,Java,CAD,Git",Software Developer
+M.Tech,Finance,7.5,"Data Analysis,C++,Docker,PostgreSQL,Angular,SQL",Financial Analyst
+MCA,Mathematics,8.7,"Kubernetes,MATLAB,Docker,R,PowerBI,Python",Data Scientist
+MCA,Mechanical,8.3,"Java,Azure,Statistics",Software Developer
+BA,Electronics,6.8,"HTML,Cloud Computing,Excel,Docker,MySQL,R",Web Developer
+B.Sc,Civil,6.4,"React,PostgreSQL,CAD",Business Analyst
+M.Tech,Business Administration,8.4,"SQL,React,HTML,JavaScript",Teacher
+M.Com,Physics,8.3,"Communication,Node.js,Python",Sales Representative
+B.Com,Information Technology,7.5,"Excel,Machine Learning,AutoCAD,Data Analysis,Leadership",Mechanical Engineer
+BA,English Literature,9.2,"Excel,AutoCAD,Kubernetes,Angular,Azure,MATLAB",Data Analyst
+BCA,Statistics,6.9,"PostgreSQL,Node.js,Java,Tableau,Angular,R",Consultant
+M.Sc,Mathematics,8.8,"Kubernetes,Problem Solving,Python,Leadership,Statistics",Data Analyst
+M.Sc,Marketing,7.4,"PowerBI,Tableau,SolidWorks,Java",Data Analyst
+BCA,Mechanical,7.4,"React,MySQL,PowerBI,Problem Solving",Teacher
+MBA,Marketing,7.9,"Excel,Kubernetes,React,Docker,AWS",Web Developer
+M.Sc,Mathematics,6.4,"Statistics,Cloud Computing,PowerBI,Kubernetes",Civil Engineer
+M.Tech,Mechanical,7.0,"Data Analysis,React,Python,Project Management,CSS",Mechanical Engineer
+B.Tech,Computer Science,7.9,"Tableau,SQL,Python,Git",Consultant
+B.Com,Statistics,7.2,"Docker,PowerBI,HTML",Data Analyst
+MBA,Statistics,6.3,"Machine Learning,React,R",Product Manager
+M.Tech,Data Science,8.7,"Leadership,PostgreSQL,SolidWorks,React",Sales Representative
+BCA,Business Administration,8.2,"Cloud Computing,Docker,R",DevOps Engineer
+M.Sc,Electronics,7.9,"Python,MATLAB,SolidWorks,PowerBI",Civil Engineer
+B.Tech,Mechanical,7.0,"Excel,C,AWS,Docker,Statistics",Sales Representative
+M.Tech,Data Science,6.8,"Kubernetes,Machine Learning,C,C++",DevOps Engineer
+BCA,Business Administration,8.6,"SolidWorks,HTML,Excel,React,CAD",Mechanical Engineer
+M.Com,Data Science,7.7,"JavaScript,AutoCAD,Angular",Mechanical Engineer
+B.Tech,Information Technology,6.8,"Kubernetes,JavaScript,Data Analysis",Consultant
+M.Com,Finance,7.5,"Data Analysis,AutoCAD,Tableau,R,PowerBI",Teacher
+MBA,Mathematics,7.1,"Deep Learning,Node.js,MATLAB",Consultant
+BCA,Finance,9.3,"Excel,R,Angular",Mechanical Engineer
+MCA,Information Technology,9.4,"Communication,Python,Excel,MATLAB,C++,SQL",Teacher
+BA,English Literature,7.7,"C++,Cloud Computing,Kubernetes,CSS,Git,AWS",Consultant
+M.Tech,Computer Science,9.4,"Deep Learning,React,Problem Solving,Python",Sales Representative
+M.Tech,Mechanical,9.5,"Excel,HTML,Machine Learning",Consultant
+BCA,Data Science,8.5,"PowerBI,Problem Solving,Azure,Excel,Machine Learning,Statistics",Business Analyst
+BA,Data Science,8.6,"C,Kubernetes,MATLAB,Node.js",Mechanical Engineer
+B.Tech,Civil,8.5,"Machine Learning,SolidWorks,PowerBI,MongoDB,Node.js,Kubernetes",Marketing Manager
+B.Com,Mathematics,9.0,"PostgreSQL,AWS,MATLAB,JavaScript",Research Assistant
+B.Com,Marketing,9.2,"PostgreSQL,Machine Learning,Tableau,JavaScript,CSS,Docker",Research Assistant
+M.Tech,Statistics,6.3,"Python,Machine Learning,MATLAB,Project Management,C,Azure",Mechanical Engineer
+MCA,Business Administration,8.4,"Node.js,Project Management,PostgreSQL",Research Assistant
+B.Com,Data Science,6.1,"Azure,Git,AWS",Data Analyst
+MBA,Information Technology,8.7,"SolidWorks,Deep Learning,React",Software Developer
+B.Tech,Mathematics,8.8,"MongoDB,MySQL,AutoCAD,Machine Learning,Azure",Sales Representative
+BA,Finance,8.8,"Data Analysis,R,PostgreSQL,Azure",Consultant
+BA,Electronics,6.8,"Excel,Docker,Python,Git,Project Management",DevOps Engineer
+M.Tech,Statistics,9.3,"AutoCAD,Docker,Excel,React,Statistics",Marketing Manager
+B.Com,Information Technology,6.8,"Git,Java,CAD,Kubernetes,Python",Data Scientist
+BA,Marketing,7.7,"AWS,MongoDB,Statistics,Docker,CSS",Web Developer
+B.Tech,Civil,8.8,"MySQL,CSS,R",Civil Engineer
+MCA,Marketing,7.5,"CSS,Project Management,MySQL,Leadership",Mechanical Engineer
+B.Sc,Civil,9.2,"Git,Node.js,HTML,Excel,C,Tableau",Product Manager
+MBA,English Literature,8.0,"CAD,Python,Docker",Web Developer
+B.Com,Mathematics,8.4,"PostgreSQL,MySQL,SQL,AWS,PowerBI",Software Developer
+BA,Data Science,7.1,"C,Excel,React,MATLAB",Web Developer
+B.Sc,Computer Science,9.3,"Tableau,HTML,SQL,Azure,Project Management",AI Engineer
+MBA,Statistics,7.3,"Machine Learning,MATLAB,SQL,Tableau,Project Management,PowerBI",Mechanical Engineer
+B.Tech,Marketing,7.3,"SolidWorks,Azure,MySQL,SQL,Leadership,Kubernetes",Teacher
+B.Tech,Physics,7.0,"Excel,R,Cloud Computing",Software Developer
+B.Tech,English Literature,7.2,"Cloud Computing,C,Problem Solving,AWS",Research Assistant
+B.Sc,English Literature,9.2,"Kubernetes,Machine Learning,CSS",Mechanical Engineer
+B.Sc,Information Technology,8.3,"CSS,Python,MongoDB",Product Manager
+BA,Mathematics,6.1,"C++,CSS,MATLAB,Leadership,HTML",Data Analyst
+B.Com,Statistics,8.7,"SolidWorks,Communication,AWS",Data Scientist
+M.Com,Civil,7.6,"C++,PowerBI,CAD",Sales Representative
+M.Tech,Statistics,8.5,"C,R,Angular,Machine Learning,Problem Solving,Tableau",Mechanical Engineer
+BA,Finance,8.0,"PostgreSQL,Leadership,Git,Excel,Communication",Sales Representative
+M.Tech,English Literature,8.5,"AutoCAD,SolidWorks,AWS,MATLAB",Research Assistant
+B.Com,Physics,7.5,"Angular,AutoCAD,Docker",Teacher
+B.Sc,Finance,9.2,"R,AutoCAD,SQL",Teacher
+B.Sc,Data Science,6.2,"HTML,MATLAB,MongoDB,AutoCAD,C++",Civil Engineer
+BA,Civil,7.2,"Machine Learning,PowerBI,AWS,SQL",Teacher
+M.Com,Mathematics,6.4,"AWS,AutoCAD,Problem Solving,Java,Kubernetes",Software Developer
+B.Sc,Civil,8.5,"Node.js,MongoDB,Python,Data Analysis,Machine Learning",Marketing Manager
+M.Tech,Electronics,8.6,"R,Leadership,Cloud Computing",Marketing Manager
+MBA,Statistics,7.2,"React,Angular,R,C++,Machine Learning",DevOps Engineer
+BA,Computer Science,8.4,"SolidWorks,AutoCAD,Tableau,MATLAB,Kubernetes",Business Analyst
+M.Com,Information Technology,7.2,"Git,Tableau,Leadership",Civil Engineer
+B.Tech,Mechanical,7.4,"Python,Cloud Computing,React",Business Analyst
+B.Sc,English Literature,6.9,"HTML,Python,Tableau,AutoCAD,Data Analysis",AI Engineer
+MBA,Data Science,8.5,"C,CAD,JavaScript,AutoCAD,Java",Financial Analyst
+M.Tech,Mathematics,8.0,"MATLAB,Git,HTML,CAD,Java,PowerBI",Research Assistant
+B.Sc,English Literature,9.3,"MySQL,R,AutoCAD,SQL,Azure,Cloud Computing",Marketing Manager
+M.Com,Information Technology,7.4,"Node.js,AWS,Deep Learning,C,Communication",Web Developer
+M.Com,Data Science,6.7,"MongoDB,Machine Learning,Azure,SQL,Docker",Business Analyst
+B.Sc,Business Administration,6.5,"Data Analysis,Tableau,Excel",Financial Analyst
+BA,Finance,8.2,"Angular,Machine Learning,SolidWorks,C,PowerBI",Financial Analyst
+BCA,English Literature,7.0,"MongoDB,Communication,C",Civil Engineer
+B.Com,Statistics,6.1,"Git,C,R,Communication,PostgreSQL",Financial Analyst
+BA,Data Science,9.3,"SolidWorks,Statistics,Angular",Consultant
+M.Com,Electronics,9.4,"SQL,Node.js,R,Communication,Data Analysis,Java",Product Manager
+B.Com,Statistics,7.8,"MySQL,Git,PostgreSQL,MATLAB",Research Assistant
+BA,Computer Science,8.8,"C,Node.js,SQL,Problem Solving,PostgreSQL",Civil Engineer
+BCA,Marketing,9.0,"Node.js,R,Machine Learning,MongoDB",Civil Engineer
+MBA,Electronics,8.1,"React,Problem Solving,PostgreSQL",Research Assistant
+B.Sc,Finance,8.5,"AutoCAD,Communication,MySQL",Software Developer
+MCA,Civil,6.6,"Node.js,Tableau,Statistics,AWS",AI Engineer
+B.Sc,Information Technology,7.0,"Communication,Project Management,Leadership",Data Scientist
+MCA,English Literature,8.2,"Machine Learning,Deep Learning,Data Analysis,Project Management,SolidWorks,Java",Sales Representative
+MCA,Finance,8.5,"Git,SolidWorks,AWS,Azure,React,PowerBI",Consultant
+M.Sc,Mathematics,8.4,"Excel,Git,PostgreSQL,Communication,MATLAB,PowerBI",DevOps Engineer
+M.Sc,English Literature,8.1,"C++,PowerBI,MySQL,Problem Solving,SQL",Web Developer
+BCA,Information Technology,8.7,"SolidWorks,Communication,Machine Learning,AutoCAD,R",Product Manager
+B.Com,Mathematics,9.3,"C++,CAD,Communication,MySQL,Azure,Statistics",Data Analyst
+MCA,Mechanical,6.1,"Node.js,Machine Learning,CSS",Data Scientist
+BCA,Statistics,8.4,"PowerBI,SolidWorks,Python,R",Software Developer
+BCA,Mechanical,8.9,"HTML,Git,Azure,React,Problem Solving,Java",Product Manager
+MBA,Finance,8.8,"C,HTML,Tableau,Java,Azure,MongoDB",AI Engineer
+BCA,Physics,6.0,"Azure,MATLAB,Data Analysis,R,Leadership",Teacher
+M.Tech,Data Science,7.9,"PostgreSQL,PowerBI,JavaScript",Marketing Manager
+MCA,Civil,8.6,"C,MongoDB,Azure,SQL,Node.js",AI Engineer
+B.Tech,Mathematics,7.9,"Excel,PowerBI,Data Analysis,CSS",Data Analyst
+B.Com,Computer Science,7.0,"Statistics,JavaScript,Angular",Civil Engineer
+M.Com,Physics,9.5,"Docker,JavaScript,Statistics,Git,MongoDB,AutoCAD",Data Scientist
+MCA,Civil,6.4,"AutoCAD,CAD,SolidWorks,PostgreSQL,Node.js",DevOps Engineer
+B.Com,Marketing,7.7,"R,AutoCAD,Data Analysis,Project Management,Git",Research Assistant
+M.Tech,Information Technology,7.1,"React,SolidWorks,AutoCAD,Deep Learning,MongoDB",Financial Analyst
+B.Tech,Marketing,9.0,"AutoCAD,Kubernetes,C++,C,CAD",Teacher
+M.Com,English Literature,8.6,"Java,Machine Learning,SolidWorks,JavaScript",AI Engineer
+M.Tech,Mechanical,8.7,"MySQL,PostgreSQL,JavaScript,Machine Learning,SolidWorks",Teacher
+MCA,Statistics,8.7,"Leadership,MySQL,CAD,Angular",Mechanical Engineer
+M.Sc,Information Technology,6.1,"Tableau,Leadership,PostgreSQL,Problem Solving",Web Developer
+BCA,English Literature,6.9,"Cloud Computing,Git,Tableau,Statistics,HTML,C",Data Analyst
+B.Com,Electronics,9.1,"R,Angular,MongoDB,C,Git,SolidWorks",Civil Engineer
+B.Sc,Marketing,8.5,"MySQL,Communication,AWS,HTML",Business Analyst
+B.Sc,Mechanical,8.8,"MySQL,Problem Solving,Excel",AI Engineer
+BA,Information Technology,6.2,"PowerBI,Leadership,MATLAB,Project Management,C,Tableau",Research Assistant
+M.Tech,Statistics,7.6,"CSS,Problem Solving,Data Analysis,AutoCAD,Communication",Data Scientist
+M.Tech,Data Science,6.5,"Deep Learning,Angular,AWS,MongoDB",Civil Engineer
+M.Tech,Civil,6.7,"CSS,React,Project Management,R,Communication",DevOps Engineer
+BA,Business Administration,6.5,"JavaScript,Java,R,Docker,Cloud Computing",Sales Representative
+BA,Finance,6.1,"React,PowerBI,Azure,CAD,Excel",Data Analyst
+B.Tech,Electronics,7.5,"Excel,Cloud Computing,Node.js,Machine Learning,Angular,AutoCAD",Research Assistant
+MCA,Physics,6.5,"Communication,Problem Solving,SQL,Angular,Azure",Financial Analyst
+M.Tech,Civil,7.6,"SQL,C++,Git,PostgreSQL",Sales Representative
+M.Sc,Electronics,8.8,"Statistics,Deep Learning,Tableau,Communication,Excel",Consultant
+BCA,Statistics,6.1,"Communication,Excel,Azure,Cloud Computing,MongoDB,Java",Data Scientist
+BCA,Statistics,8.1,"Git,Project Management,Python,SQL,AutoCAD,C",Mechanical Engineer
+MCA,English Literature,7.4,"CAD,C++,Problem Solving",Business Analyst
+MCA,Data Science,7.0,"Communication,SolidWorks,Kubernetes,HTML,CSS,C++",Marketing Manager
+MCA,English Literature,9.5,"Machine Learning,Statistics,Communication,CAD,JavaScript",Data Scientist
+B.Tech,Electronics,8.5,"Leadership,Excel,Machine Learning,Communication,CSS,Deep Learning",Research Assistant
+B.Sc,Physics,9.5,"Node.js,Communication,Project Management,Tableau,React",Consultant
+B.Tech,Mathematics,7.2,"MATLAB,React,Java",Consultant
+BCA,Finance,8.7,"C++,PowerBI,Deep Learning,Leadership",Marketing Manager
+B.Sc,Finance,6.8,"Statistics,Java,SolidWorks",Research Assistant
+MBA,Electronics,7.4,"MATLAB,Communication,PowerBI,C++",AI Engineer
+M.Com,Mechanical,8.0,"Leadership,PostgreSQL,Angular,Data Analysis,Excel,Tableau",Research Assistant
+M.Com,Mathematics,8.4,"PowerBI,Statistics,Azure,Kubernetes,Problem Solving",Civil Engineer
+M.Sc,Civil,8.7,"Tableau,Angular,PowerBI,MongoDB",Mechanical Engineer
+BCA,Information Technology,8.0,"CAD,MongoDB,Machine Learning,Git,JavaScript,Leadership",Data Analyst
+MCA,Statistics,8.3,"Cloud Computing,Statistics,Kubernetes,Leadership,CSS,C++",Product Manager
+M.Sc,Computer Science,8.3,"AWS,C++,SQL,MATLAB",Research Assistant
+B.Com,Information Technology,8.4,"Python,Problem Solving,Deep Learning,MATLAB",Consultant
+B.Com,Finance,6.7,"Angular,Git,C++,R,AWS",Data Scientist
+B.Sc,Physics,9.1,"JavaScript,CAD,Tableau,Data Analysis",Civil Engineer
+B.Tech,Computer Science,7.0,"Node.js,Git,Excel",Consultant
+B.Sc,Data Science,7.6,"HTML,Node.js,Deep Learning,Excel",Mechanical Engineer
+B.Sc,Computer Science,8.6,"Statistics,Data Analysis,CAD,AutoCAD,Communication",Research Assistant
+M.Tech,Physics,8.3,"CSS,PowerBI,Angular,Azure",Software Developer
+BCA,Physics,6.8,"Node.js,React,Python,Docker,MySQL",Product Manager
+B.Tech,Finance,6.4,"Deep Learning,CAD,Communication,React,HTML",Civil Engineer
+MCA,Business Administration,6.8,"PowerBI,Machine Learning,Excel,MySQL",Sales Representative
+M.Com,Statistics,8.7,"Azure,R,Leadership,SolidWorks",Teacher
+M.Tech,Business Administration,6.4,"Project Management,Machine Learning,Deep Learning,Angular",Financial Analyst
+M.Tech,Finance,6.7,"R,Communication,SolidWorks,C++,Excel,C",Sales Representative
+B.Com,Business Administration,6.2,"React,Java,CAD,Docker,Python,MySQL",Business Analyst
+BA,Information Technology,6.2,"C,Project Management,C++,PowerBI,JavaScript",Civil Engineer
+MBA,Electronics,8.7,"MySQL,PostgreSQL,SolidWorks,Project Management,Communication,JavaScript",AI Engineer
+MCA,Information Technology,6.6,"Leadership,CSS,AWS,Python,Java,Machine Learning",Financial Analyst
+M.Com,Physics,7.9,"Azure,Excel,MongoDB,Machine Learning",Mechanical Engineer
+M.Sc,Marketing,8.7,"MATLAB,Java,Azure",Business Analyst
+M.Tech,Information Technology,8.1,"C++,Azure,JavaScript,CAD,SolidWorks,HTML",Business Analyst
+B.Tech,Electronics,7.8,"AWS,Angular,Azure,React,Machine Learning",Product Manager
+MBA,Civil,7.0,"AutoCAD,Problem Solving,Tableau,C++",Teacher
+MBA,English Literature,7.8,"MATLAB,Machine Learning,React,PostgreSQL,Data Analysis,Communication",Consultant
+M.Sc,Mechanical,7.1,"Excel,C++,Problem Solving,MATLAB",Sales Representative
+M.Com,Data Science,6.5,"Docker,Cloud Computing,Node.js,R",Financial Analyst
+MCA,Information Technology,7.9,"C++,Kubernetes,PostgreSQL,JavaScript",Data Analyst
+M.Sc,English Literature,8.7,"PowerBI,Cloud Computing,Node.js,React",Software Developer
+M.Sc,Mechanical,9.4,"PowerBI,Azure,Cloud Computing",Marketing Manager
+M.Sc,Data Science,7.1,"PostgreSQL,Excel,Project Management,MongoDB,React",Mechanical Engineer
+MCA,Data Science,9.1,"SQL,PowerBI,Angular,Cloud Computing,MySQL,Deep Learning",Sales Representative
+B.Tech,Business Administration,9.0,"Java,Docker,Problem Solving,MATLAB",Civil Engineer
+B.Sc,Mechanical,7.2,"Azure,Tableau,Node.js,Docker,Project Management,PowerBI",Consultant
+B.Com,Electronics,8.6,"Deep Learning,CSS,Project Management,Tableau,Data Analysis",Data Scientist
+M.Com,Computer Science,8.9,"C++,Python,MATLAB",AI Engineer
+M.Sc,Information Technology,8.5,"Cloud Computing,Communication,Excel",Teacher
+B.Tech,Business Administration,8.2,"Tableau,Java,Python,MATLAB,Leadership,Problem Solving",Mechanical Engineer
+M.Com,Civil,6.1,"Data Analysis,SQL,Project Management,Machine Learning,Azure,Leadership",Mechanical Engineer
+MCA,Civil,8.8,"MySQL,CAD,Excel",Product Manager
+M.Sc,Civil,8.4,"JavaScript,R,CAD",Marketing Manager
+MBA,Data Science,7.7,"Deep Learning,R,Tableau",Sales Representative
+MCA,Business Administration,9.4,"Leadership,JavaScript,AWS",Business Analyst
+BA,Statistics,6.9,"Kubernetes,Project Management,JavaScript",DevOps Engineer
+MCA,Computer Science,9.4,"CAD,C,React,Deep Learning",Product Manager
+BA,Physics,8.4,"PostgreSQL,CSS,R,Communication,MongoDB",Data Scientist
+M.Tech,Physics,6.8,"Node.js,CAD,Angular",Software Developer
+BCA,English Literature,9.5,"AWS,MongoDB,PostgreSQL,AutoCAD,Data Analysis,Node.js",Marketing Manager
+M.Tech,English Literature,8.2,"C,R,Kubernetes,Machine Learning",Marketing Manager
+B.Sc,Marketing,7.4,"SQL,R,Python,React,SolidWorks",Teacher
+BCA,Information Technology,6.5,"AutoCAD,SolidWorks,Problem Solving,Communication",Sales Representative
+M.Tech,Computer Science,6.3,"Angular,PostgreSQL,Python",Civil Engineer
+MBA,Physics,8.7,"Leadership,Deep Learning,PostgreSQL,CSS",Mechanical Engineer
+BCA,Civil,7.7,"Deep Learning,AutoCAD,Kubernetes",Sales Representative
+BCA,Statistics,8.7,"Docker,Azure,Tableau,Statistics,Excel",Web Developer
+B.Sc,Civil,6.0,"Node.js,PostgreSQL,Problem Solving,SolidWorks,Leadership,Cloud Computing",AI Engineer
+BCA,Mathematics,8.1,"PowerBI,Angular,Data Analysis,CAD",Research Assistant
+BCA,Marketing,8.4,"Azure,Angular,PostgreSQL,Kubernetes,CAD,Data Analysis",Web Developer
+BA,Mechanical,8.1,"Problem Solving,Java,Excel,Cloud Computing",Financial Analyst
+BCA,Marketing,6.2,"Tableau,CSS,React,Azure,Docker,Node.js",AI Engineer
+MBA,English Literature,7.3,"PowerBI,CAD,Communication,MATLAB,JavaScript,Project Management",Teacher
+M.Com,Business Administration,8.2,"SQL,Azure,MongoDB",DevOps Engineer
+BA,Computer Science,8.0,"Node.js,AutoCAD,SQL,Python,Leadership,CSS",Product Manager
+M.Com,Marketing,7.8,"SolidWorks,MySQL,CAD,Excel",AI Engineer
+MCA,Computer Science,7.7,"MATLAB,R,HTML,Machine Learning,MongoDB",Civil Engineer
+MCA,Statistics,8.7,"MongoDB,PowerBI,SQL,SolidWorks,Communication,Deep Learning",Data Analyst
+BCA,Computer Science,8.8,"Java,Node.js,SQL",DevOps Engineer
+M.Sc,Data Science,6.6,"Node.js,Problem Solving,AutoCAD,Excel",Product Manager
+MBA,Finance,6.6,"CAD,Java,Statistics,SolidWorks,AutoCAD,Leadership",Software Developer
+M.Sc,Mechanical,7.0,"SQL,Project Management,Data Analysis",Teacher
+MCA,Mechanical,7.6,"Tableau,Leadership,Angular,PostgreSQL,CAD",Web Developer
+MCA,Mathematics,9.0,"React,R,CSS,Angular",Web Developer
+M.Sc,Civil,6.4,"Machine Learning,Communication,PostgreSQL,MATLAB,CSS",Marketing Manager
+MBA,Electronics,7.7,"Problem Solving,Deep Learning,Tableau,Git",AI Engineer
+B.Sc,Mathematics,8.9,"MongoDB,Python,Tableau",AI Engineer
+M.Sc,Physics,9.4,"MATLAB,Tableau,Problem Solving,SolidWorks,Project Management,R",Data Analyst
+BA,Computer Science,8.8,"Git,JavaScript,Kubernetes,AWS",Civil Engineer
+B.Sc,English Literature,7.6,"Problem Solving,Communication,HTML,Leadership,Kubernetes,PostgreSQL",Teacher
+M.Com,English Literature,6.1,"Project Management,Cloud Computing,AutoCAD,SQL,Azure,Machine Learning",Data Scientist
+B.Com,Civil,7.2,"SolidWorks,HTML,Azure",Business Analyst
+BA,Marketing,7.2,"Deep Learning,CSS,Cloud Computing,Leadership,C++,Git",Teacher
+M.Com,Civil,8.1,"Angular,Git,Kubernetes,Communication",Web Developer
+B.Sc,English Literature,8.7,"Kubernetes,CSS,Azure",AI Engineer
+MCA,Mechanical,8.7,"Tableau,Machine Learning,Kubernetes,MATLAB,PostgreSQL,AWS",Data Analyst
+M.Tech,Physics,7.8,"MySQL,Excel,Tableau,Angular,Python",Data Analyst
+B.Com,Finance,8.3,"C,Project Management,CAD,Cloud Computing,AutoCAD",Business Analyst
+B.Com,Civil,7.1,"Node.js,Problem Solving,CSS,Tableau,C++",Data Scientist
+M.Tech,Finance,8.7,"Java,HTML,Deep Learning,SolidWorks,Excel,Python",Sales Representative
+M.Sc,Marketing,9.2,"Deep Learning,Kubernetes,R,MySQL,Docker",Data Analyst
+MCA,Finance,9.2,"C++,CAD,React,AWS",Sales Representative
+M.Tech,Marketing,6.3,"PowerBI,C,CSS,AWS",Financial Analyst
+B.Tech,Computer Science,8.4,"AutoCAD,CSS,PowerBI",Data Analyst
+M.Sc,Physics,6.3,"SQL,Angular,MySQL",Civil Engineer
+B.Sc,Physics,8.7,"Machine Learning,C,Leadership,Python",DevOps Engineer
+B.Com,Mathematics,8.5,"MATLAB,SolidWorks,Cloud Computing,R",Web Developer
+B.Sc,English Literature,6.4,"MongoDB,AutoCAD,Angular,CSS,Azure,Communication",Data Analyst
+M.Sc,Data Science,8.1,"Java,React,Cloud Computing,Leadership,Communication",Business Analyst
+MBA,Civil,8.3,"Tableau,PostgreSQL,HTML,Azure",Consultant
+BA,Information Technology,7.8,"MySQL,Angular,CSS",Marketing Manager
+BA,Physics,7.3,"PowerBI,C,Java,Python",Mechanical Engineer
+M.Sc,Computer Science,9.2,"Communication,Git,Problem Solving,MATLAB,AutoCAD,MongoDB",Marketing Manager
+M.Tech,Finance,7.9,"Kubernetes,R,React,Communication",Business Analyst
+B.Sc,Data Science,7.1,"React,AutoCAD,Azure",Data Scientist
+M.Sc,Information Technology,9.2,"Excel,C++,React",DevOps Engineer
+M.Tech,Computer Science,8.5,"Deep Learning,Tableau,MongoDB",Mechanical Engineer
+B.Sc,Mathematics,6.4,"HTML,Java,Node.js,AutoCAD,Kubernetes",Data Analyst
+BCA,Marketing,9.4,"Tableau,Excel,Communication",Teacher
+B.Tech,Statistics,9.0,"MySQL,Deep Learning,Docker,SQL",Web Developer
+M.Sc,Marketing,7.8,"Python,Azure,JavaScript",Consultant
+MCA,Physics,9.2,"JavaScript,Problem Solving,MATLAB,AWS",Research Assistant
+M.Sc,Physics,9.2,"Kubernetes,C,MySQL,HTML,Communication",Data Scientist
+B.Sc,Mechanical,8.8,"CAD,C,Excel",Civil Engineer
+BCA,Mathematics,6.3,"Python,MySQL,Statistics,Git,React,Project Management",Product Manager
+B.Com,Mathematics,8.1,"Statistics,Project Management,Azure,Machine Learning,Python,Excel",Sales Representative
+B.Tech,Mechanical,7.9,"Node.js,Python,PostgreSQL",Civil Engineer
+M.Tech,Mechanical,7.9,"MATLAB,Tableau,C++,Machine Learning",Mechanical Engineer
+M.Tech,Computer Science,9.2,"MySQL,Excel,R,SQL,CSS,Angular",Marketing Manager
+M.Tech,Business Administration,8.0,"CSS,Azure,Git,Docker,Angular,Excel",Marketing Manager
+MCA,Mathematics,7.6,"C,Statistics,CSS,SQL",AI Engineer
+M.Tech,Electronics,7.6,"MATLAB,HTML,Project Management,MongoDB,Cloud Computing",Financial Analyst
+BCA,Statistics,6.9,"R,Deep Learning,React",Data Scientist
+M.Sc,Mathematics,6.5,"MongoDB,CAD,Communication,C++",Civil Engineer
+BCA,Electronics,6.1,"SolidWorks,Azure,SQL,Excel,Leadership,CAD",AI Engineer
+M.Tech,Computer Science,6.2,"CSS,Statistics,CAD,MySQL",Data Analyst
+BA,Business Administration,6.9,"Java,C,Statistics",Financial Analyst
+B.Sc,Information Technology,9.2,"HTML,JavaScript,Excel,C++,Deep Learning",Sales Representative
+MBA,Statistics,6.1,"Data Analysis,MongoDB,Cloud Computing,Problem Solving,Kubernetes,CSS",Financial Analyst
+B.Sc,Computer Science,8.1,"Git,Tableau,MATLAB,Problem Solving",Consultant
+B.Tech,Information Technology,7.0,"MATLAB,Statistics,Leadership,Azure",Software Developer
+MBA,English Literature,8.5,"Project Management,Tableau,MongoDB,Communication,Angular,Statistics",Mechanical Engineer
+B.Sc,Computer Science,7.1,"Java,Kubernetes,C++,PowerBI",Teacher
+BA,Mechanical,9.4,"Azure,Kubernetes,Project Management",Data Scientist
+M.Sc,Business Administration,9.0,"MongoDB,Data Analysis,Project Management,Azure,Angular,CAD",Teacher
+BA,Computer Science,8.5,"Machine Learning,Statistics,Tableau,Project Management,React",DevOps Engineer
+B.Com,Computer Science,6.3,"AWS,Java,Leadership,PowerBI",Software Developer
+MCA,Business Administration,6.7,"Node.js,Data Analysis,Angular,C++",Software Developer
+B.Sc,Business Administration,8.5,"HTML,Leadership,MySQL,C",Teacher
+MBA,Business Administration,6.4,"Angular,CSS,Deep Learning,AutoCAD,Tableau",Research Assistant
+B.Sc,Marketing,9.4,"AWS,Data Analysis,PostgreSQL,React,Git",AI Engineer
+B.Sc,Marketing,6.0,"JavaScript,Data Analysis,Angular,AWS,SQL,Excel",Consultant
+B.Sc,Mathematics,8.6,"MongoDB,Angular,Deep Learning,R",Research Assistant
+B.Com,Computer Science,6.9,"C,MongoDB,Docker,SQL",Software Developer
+B.Tech,Physics,7.5,"Deep Learning,MATLAB,Tableau,PostgreSQL,MongoDB,Kubernetes",Marketing Manager
+M.Tech,Statistics,8.8,"Deep Learning,SolidWorks,C,JavaScript",Civil Engineer
+B.Tech,Mathematics,6.9,"C,Node.js,Deep Learning",Marketing Manager
+B.Sc,Marketing,6.3,"Node.js,PowerBI,Java",Sales Representative
+B.Sc,Business Administration,9.1,"C++,SQL,Node.js,Cloud Computing",Business Analyst
+MBA,Marketing,7.9,"Git,React,Azure,SQL,C++",Marketing Manager
+BA,Data Science,8.9,"C++,MySQL,Python,AutoCAD",Data Analyst
+BCA,Finance,8.2,"Statistics,SQL,Java,Cloud Computing,Deep Learning,Angular",Civil Engineer
+M.Tech,Statistics,9.0,"CAD,PowerBI,Tableau,Docker,R",Marketing Manager
+B.Sc,Mathematics,9.1,"Data Analysis,SolidWorks,JavaScript,Docker,Excel",Mechanical Engineer
+M.Sc,Civil,8.0,"SQL,R,MongoDB,Project Management",Sales Representative
+BA,Mechanical,7.9,"Leadership,MATLAB,PowerBI,Azure,Problem Solving,Machine Learning",Data Analyst
+MBA,Marketing,6.1,"HTML,SolidWorks,Data Analysis,Deep Learning",Business Analyst
+M.Sc,Electronics,6.1,"AutoCAD,Statistics,Machine Learning",Mechanical Engineer
+MCA,Marketing,9.2,"R,PostgreSQL,Problem Solving",Marketing Manager
+M.Com,Mathematics,9.0,"Python,Leadership,MATLAB,HTML,Project Management,C",AI Engineer
+BA,Business Administration,8.0,"SQL,Git,Project Management",Teacher
+MBA,Civil,7.3,"PowerBI,JavaScript,Data Analysis,Kubernetes,CAD,C",Marketing Manager
+B.Tech,Physics,9.1,"Azure,C++,PowerBI,Kubernetes,MySQL",Software Developer
+MCA,English Literature,7.1,"Tableau,SQL,AWS,CSS,React",Financial Analyst
+MCA,Civil,8.6,"Statistics,SolidWorks,Cloud Computing",Sales Representative
+B.Com,English Literature,7.8,"C++,Communication,Deep Learning,C,React",Marketing Manager
+B.Sc,English Literature,9.0,"Data Analysis,Statistics,C++",Product Manager
+B.Tech,Statistics,6.2,"Statistics,Kubernetes,MySQL,Excel,Communication",Marketing Manager
+M.Tech,Finance,6.1,"Tableau,SolidWorks,Data Analysis,PowerBI,Problem Solving",Teacher
+MCA,Electronics,8.9,"R,Git,Java,PostgreSQL,C++",DevOps Engineer
+BA,English Literature,9.4,"AWS,Cloud Computing,Kubernetes,MATLAB",Software Developer
+B.Tech,Statistics,9.2,"Python,AWS,Docker,React",Mechanical Engineer
+MBA,Physics,9.0,"Docker,Cloud Computing,Excel,React,CAD,Git",Web Developer
+B.Tech,Data Science,9.5,"Problem Solving,Git,React,SQL,PowerBI",Data Analyst
+MCA,Civil,8.2,"Docker,React,Statistics,Machine Learning,Leadership",Product Manager
+B.Tech,English Literature,9.0,"Angular,CSS,Java,Tableau,Git,Project Management",Sales Representative
+MBA,Physics,8.6,"Node.js,AWS,Project Management,PowerBI",Teacher
+M.Com,Civil,9.0,"Git,SQL,PowerBI,CSS",Mechanical Engineer
+M.Com,English Literature,9.2,"R,AWS,MongoDB,React,MATLAB",Research Assistant
+MCA,Civil,8.0,"HTML,PowerBI,C++,C,Project Management,SolidWorks",Business Analyst
+M.Com,Information Technology,9.0,"Leadership,React,MATLAB,C++,Machine Learning,C",Business Analyst
+MCA,Physics,9.5,"Machine Learning,Angular,Data Analysis,R,Tableau,Deep Learning",DevOps Engineer
+MCA,Finance,6.2,"Kubernetes,Cloud Computing,Deep Learning,Leadership,Tableau,CAD",Data Analyst
+B.Sc,Business Administration,7.5,"CAD,AutoCAD,PowerBI,PostgreSQL,Python,Java",Business Analyst
+MCA,Computer Science,9.1,"Java,Python,Azure,AWS",Teacher
+BCA,Electronics,6.4,"Deep Learning,C,JavaScript,React,Git",Financial Analyst
+M.Com,Business Administration,7.8,"CSS,Node.js,Tableau,MongoDB,Statistics,R",Marketing Manager
+B.Tech,Mechanical,6.8,"Cloud Computing,Java,Communication,Deep Learning",Web Developer
+MCA,Marketing,8.3,"PostgreSQL,Docker,Project Management",Data Scientist
+BA,Computer Science,8.3,"C++,HTML,MATLAB",Financial Analyst
+MBA,Information Technology,7.9,"Machine Learning,Cloud Computing,Python,React,MATLAB,Node.js",Web Developer
+M.Com,Civil,8.2,"MATLAB,SQL,Communication,HTML",Civil Engineer
+M.Tech,English Literature,6.4,"Statistics,Docker,Leadership,MongoDB",Sales Representative
+BCA,Electronics,6.1,"Cloud Computing,PowerBI,Node.js,Azure,Python,Tableau",Data Analyst
+M.Tech,Business Administration,8.3,"R,Communication,C,SQL",Mechanical Engineer
+M.Sc,Statistics,9.5,"Docker,Excel,C++,SQL,Data Analysis",Data Scientist
+BCA,Mathematics,8.8,"AutoCAD,HTML,SQL,JavaScript,Python",AI Engineer
+B.Sc,Mathematics,7.3,"Kubernetes,R,MySQL,Node.js,Data Analysis,C++",Marketing Manager
+MBA,Statistics,7.0,"PowerBI,MATLAB,Deep Learning,HTML,CSS,MongoDB",Data Scientist
+B.Sc,Information Technology,7.5,"SolidWorks,Data Analysis,PostgreSQL,MongoDB,Java,AutoCAD",AI Engineer
+B.Com,Statistics,6.4,"SolidWorks,JavaScript,C,Docker,Angular,Python",Product Manager
+MCA,Data Science,7.8,"AutoCAD,Azure,PowerBI",Teacher
+MBA,Electronics,8.9,"Python,Deep Learning,Communication",Consultant
+B.Com,Electronics,6.3,"Angular,Azure,Node.js,Kubernetes,C++,Docker",Product Manager
+M.Com,Finance,7.3,"R,Excel,SolidWorks,Tableau",Financial Analyst
+MCA,Information Technology,9.4,"SQL,CAD,MATLAB",Data Scientist
+M.Com,Data Science,6.0,"React,Communication,Problem Solving",Business Analyst
+B.Com,Mathematics,7.3,"AWS,Excel,Node.js",Consultant
+MCA,Marketing,7.6,"AWS,Python,Node.js",Teacher
+BCA,Data Science,7.8,"JavaScript,Deep Learning,Tableau",AI Engineer
+MBA,Information Technology,6.9,"Statistics,HTML,CAD,Cloud Computing",Financial Analyst
+M.Sc,Marketing,7.2,"JavaScript,HTML,SolidWorks,Excel,CSS,PowerBI",Consultant
+B.Tech,Data Science,8.6,"PowerBI,Communication,Data Analysis,Leadership,CSS,C++",Marketing Manager
+BA,Business Administration,9.1,"MATLAB,Azure,Kubernetes,CAD,Node.js,Machine Learning",Financial Analyst
+B.Sc,Electronics,7.4,"Problem Solving,Angular,Cloud Computing,Statistics,Git",Teacher
+B.Sc,Marketing,8.3,"Communication,Project Management,Angular,HTML",Teacher
+M.Com,Statistics,8.0,"Project Management,Git,AutoCAD,Python,SQL,Communication",Marketing Manager
+B.Sc,Computer Science,8.3,"Kubernetes,Deep Learning,Git,Docker",AI Engineer
+B.Tech,Marketing,8.7,"Project Management,JavaScript,MongoDB,SolidWorks",Web Developer
+BA,Finance,8.6,"Problem Solving,PostgreSQL,Azure,Communication",Civil Engineer
+B.Tech,Physics,7.4,"Problem Solving,C++,Python,Docker,Statistics",Financial Analyst
+M.Sc,Finance,8.5,"Project Management,Statistics,Git,SolidWorks,Data Analysis",Data Analyst
+B.Sc,Electronics,8.6,"PostgreSQL,JavaScript,AutoCAD",Mechanical Engineer
+M.Com,Civil,6.5,"Python,Node.js,Excel,Machine Learning,JavaScript",AI Engineer
+MCA,Business Administration,6.2,"Tableau,Problem Solving,MongoDB,C,Angular",Product Manager
+B.Sc,Data Science,6.2,"MATLAB,Project Management,CAD,R",Teacher
+M.Sc,Mechanical,8.3,"MySQL,Git,Cloud Computing,Leadership,PowerBI",Software Developer
+M.Tech,Finance,7.2,"Azure,JavaScript,Angular,PostgreSQL",Web Developer
+MBA,Civil,7.9,"Java,Leadership,MySQL,Communication,SolidWorks",Consultant
+B.Tech,Civil,9.1,"Angular,Communication,R,SQL",DevOps Engineer
+M.Com,Data Science,6.0,"Cloud Computing,AutoCAD,SQL",Business Analyst
+M.Com,Marketing,9.1,"C,Machine Learning,Java,Excel,Node.js,Leadership",Data Analyst
+M.Tech,Computer Science,6.6,"Problem Solving,C,AWS,Docker,MATLAB",Marketing Manager
+B.Com,Finance,7.4,"Java,PostgreSQL,HTML,Project Management,Python",Data Analyst
+BA,Computer Science,8.5,"MongoDB,Communication,SQL",Civil Engineer
+BCA,Business Administration,6.3,"PostgreSQL,CAD,Java,PowerBI,Deep Learning,Kubernetes",Product Manager
+B.Sc,Marketing,7.4,"Machine Learning,React,MySQL,Python,Problem Solving",AI Engineer
+M.Tech,Computer Science,6.0,"Project Management,R,React,Cloud Computing,MongoDB,SQL",Sales Representative
+M.Com,Electronics,6.6,"Docker,Statistics,HTML,Data Analysis",Data Scientist
+M.Com,Statistics,8.3,"Git,C,Docker",Web Developer
+M.Sc,Marketing,8.0,"MongoDB,CSS,Azure,SQL,Git",Data Analyst
+M.Sc,Mathematics,7.7,"React,Machine Learning,MySQL,Angular,AutoCAD",DevOps Engineer
+B.Tech,Mathematics,6.9,"AutoCAD,Kubernetes,MySQL,CSS",Research Assistant
+B.Com,Statistics,7.6,"Tableau,Problem Solving,SQL,Data Analysis,R",Mechanical Engineer
+B.Sc,Data Science,6.7,"C,Java,Communication",Software Developer
+BA,Business Administration,7.4,"JavaScript,Problem Solving,Docker,Project Management",Consultant
+B.Sc,Mathematics,7.4,"CSS,Excel,Communication,R,CAD",Teacher
+M.Com,Computer Science,8.3,"Communication,CSS,SolidWorks,Deep Learning",DevOps Engineer
+BA,Business Administration,8.3,"PowerBI,MongoDB,JavaScript,AWS",Consultant
+M.Sc,Information Technology,6.9,"JavaScript,Cloud Computing,Leadership,MySQL",Marketing Manager
+B.Com,Statistics,9.1,"Angular,SQL,Leadership",Mechanical Engineer
+BCA,Business Administration,7.9,"PostgreSQL,MySQL,C,Leadership",Mechanical Engineer
+MBA,Mechanical,7.8,"MongoDB,Tableau,PowerBI,Python,Communication",AI Engineer
+B.Com,Electronics,6.8,"Cloud Computing,Machine Learning,Data Analysis,Deep Learning,MySQL",Web Developer
+M.Sc,Physics,8.8,"PowerBI,Cloud Computing,Deep Learning",Sales Representative
+B.Tech,Mechanical,6.2,"CSS,Communication,JavaScript,Machine Learning",Data Scientist
+B.Sc,Civil,9.2,"Java,Git,R,Cloud Computing,SolidWorks,React",Consultant
+B.Com,Electronics,6.8,"Machine Learning,Data Analysis,Communication,Docker,Deep Learning,MySQL",Research Assistant
+B.Com,Business Administration,8.1,"PostgreSQL,CSS,SQL,Java",Business Analyst
+M.Com,Data Science,8.4,"SQL,Data Analysis,PowerBI,JavaScript",Web Developer
+M.Tech,Statistics,8.3,"AutoCAD,Leadership,MATLAB",Teacher
+B.Tech,Marketing,7.9,"PowerBI,PostgreSQL,MongoDB,SQL",Sales Representative
+B.Sc,Civil,7.7,"R,Git,Project Management,MATLAB",Mechanical Engineer
+M.Sc,Computer Science,8.5,"Leadership,HTML,Python",Marketing Manager
+M.Sc,Marketing,8.8,"MySQL,SQL,Machine Learning,AutoCAD,Docker,CSS",Sales Representative
+BA,Mathematics,8.1,"Cloud Computing,MATLAB,PowerBI,Data Analysis,MySQL,Kubernetes",Consultant
+BCA,Civil,8.0,"CSS,HTML,AWS,SolidWorks,Deep Learning,C++",Business Analyst
+M.Com,Physics,8.8,"Deep Learning,PostgreSQL,Python",Data Analyst
+B.Sc,Statistics,9.2,"R,C,Docker,AWS,MySQL,JavaScript",Data Scientist
+MBA,Physics,8.1,"C++,Data Analysis,Tableau,SolidWorks,Python",Business Analyst
+M.Com,Civil,6.7,"Deep Learning,JavaScript,MySQL,Azure",Software Developer
+B.Sc,Information Technology,9.5,"MongoDB,CAD,Project Management,Statistics,Python,MySQL",Data Analyst
+M.Tech,Data Science,7.0,"MongoDB,Kubernetes,AWS,Statistics,Excel",Marketing Manager
+BA,Computer Science,6.9,"Communication,SQL,C,Problem Solving,Git,Deep Learning",Web Developer
+M.Com,Civil,9.1,"SolidWorks,PostgreSQL,PowerBI,Azure,Node.js",Financial Analyst
+B.Com,Business Administration,9.0,"HTML,Docker,C,PostgreSQL,AWS,Node.js",Product Manager
+MCA,Physics,9.3,"Docker,Azure,Git",Data Analyst
+MBA,Finance,8.6,"C,Problem Solving,Data Analysis,PowerBI,Angular",Teacher
+M.Sc,Business Administration,6.9,"Tableau,Statistics,Azure,Docker",Business Analyst
+M.Sc,Mechanical,8.9,"Machine Learning,SQL,HTML,R,Tableau",Software Developer
+M.Com,Computer Science,9.0,"Angular,Tableau,Kubernetes,Data Analysis,Communication",Mechanical Engineer
+MBA,Mechanical,8.6,"C++,Leadership,AutoCAD,PowerBI",Data Scientist
+M.Com,Mathematics,7.4,"Excel,HTML,Leadership,Angular",Software Developer
+B.Tech,Finance,6.7,"Angular,MySQL,Docker",DevOps Engineer
+M.Com,Civil,6.8,"Node.js,MySQL,Data Analysis,Tableau,AutoCAD,SQL",Sales Representative
+MCA,Mathematics,9.0,"SolidWorks,Data Analysis,CSS,AWS,SQL",Mechanical Engineer
+M.Sc,Data Science,7.5,"Statistics,Machine Learning,Project Management,PowerBI,Python,R",Sales Representative
+B.Com,Electronics,9.5,"Tableau,React,Docker,Problem Solving,C++",Marketing Manager
+M.Tech,Marketing,6.6,"Docker,PowerBI,SQL,SolidWorks",Research Assistant
+BCA,Mathematics,7.3,"MongoDB,Java,MATLAB,HTML,Statistics",DevOps Engineer
+BCA,Mathematics,7.1,"SolidWorks,R,PostgreSQL,Git,Excel,Angular",AI Engineer
+B.Sc,Finance,8.8,"MATLAB,CAD,C,R,Deep Learning",Research Assistant
+M.Sc,Mathematics,7.1,"Kubernetes,CAD,SolidWorks,MySQL,Leadership",Financial Analyst
+btech,computer science,8.9,"python,java,data structures,algorithms",Software Developer
+M.Sc,data science,9.2,"python,scikit-learn,statistics",Data Scientist
+B.Tech,information technology,7.8,"html,css,javascript,react",Full Stack Developer
+MBA,project management,8.7,"leadership,agile,scheduling",Project Manager
+B.Sc,informatics,8.1,"cloud,aws,azure",Cloud Engineer
+B.Tech,computer science,8.4,"oop,problem solving",Software Developer
+M.Sc,data science,8.5,"deep learning,pandas,r",Data Scientist
+B.Tech,information technology,6.9,"nodejs,express,backend",Full Stack Developer
+BBA,management,7.4,"stakeholder,project management",Project Manager
+B.Sc,cloud computing,7.2,"gcp,devops,kubernetes",Cloud Engineer
+BEng,software engineering,9.3,"python,java,c++",Software Developer
+B.Sc,statistics,8.9,"data science,python,statistics",Data Scientist
+M.Tech,web technology,8.7,"html,css,javascript,angular",Full Stack Developer
+MBA,operations management,7.6,"project management,leadership",Project Manager
+BCA,cloud systems,8.2,"cloud,aws,docker",Cloud Engineer
+B.Tech,computer science,8.0,"data structures,python",Software Developer
+M.Sc,data analytics,9.1,"python,statistics,scikit-learn",Data Scientist
+BEng,information technology,7.8,"react,frontend,backend",Full Stack Developer
+MBA,agile management,8.5,"agile,scrum,stakeholder",Project Manager
+B.Sc,cloud technology,8.6,"cloud,azure,cloud security",Cloud Engineer
+B.Tech,software engineering,8.2,"java,c++,problem solving",Software Developer
+M.Sc,artificial intelligence,9.0,"python,deep learning,statistics",Data Scientist
+MCA,computer applications,8.5,"html,css,javascript,react",Full Stack Developer
+MBA,finance management,8.1,"project management,leadership",Project Manager
+B.Sc,cloud computing,7.8,"gcp,kubernetes,cloud architecture",Cloud Engineer
+PhD,computer science,9.1,"python,r,statistics,deep learning",Data Scientist
+B.Tech,web development,8.6,"javascript,nodejs,express",Full Stack Developer
+MBA,strategic management,8.0,"agile,leadership,scheduling",Project Manager
+B.Sc,cloud computing,8.1,"aws,azure,docker",Cloud Engineer
+BEng,software engineering,7.7,"problem solving,data structures,algorithms",Software Developer
+M.Tech,Computer Science,8.6,"AWS,CSS,SQL,Project Management",Data Analyst
+BA,Physics,6.1,"Cloud Computing,AWS,Communication",Software Developer
+M.Com,Mechanical,8.5,"AWS,SolidWorks,Kubernetes,Python,Deep Learning,MongoDB",Sales Representative
+MCA,Civil,6.5,"SQL,R,PostgreSQL,MongoDB,Docker",Data Scientist
+B.Com,Data Science,6.4,"R,Git,MySQL,Statistics,C,Java",Product Manager
+BCA,Information Technology,9.0,"PostgreSQL,Kubernetes,Excel",Teacher
+B.Sc,Mathematics,7.2,"C,Deep Learning,Project Management,Azure,Excel",Marketing Manager
+BCA,Finance,8.4,"Angular,C++,AWS,JavaScript",Research Assistant
+MBA,Civil,6.2,"Cloud Computing,Tableau,CAD,Excel,Machine Learning",Mechanical Engineer
+B.Sc,Mechanical,8.6,"AutoCAD,CAD,MySQL,AWS,CSS",Consultant
+M.Tech,English Literature,6.2,"Machine Learning,Deep Learning,AutoCAD",Data Analyst
+MBA,Physics,8.1,"Leadership,Docker,Python,HTML,Kubernetes,PostgreSQL",Research Assistant
+M.Tech,Civil,7.5,"Python,Docker,Communication,Data Analysis,SQL,AutoCAD",Civil Engineer
+B.Com,Physics,8.9,"Git,AutoCAD,JavaScript,Project Management",Data Analyst
+M.Tech,Computer Science,7.7,"Docker,C,C++,R,PostgreSQL",Software Developer
+MBA,Mechanical,8.0,"PostgreSQL,PowerBI,Machine Learning,Leadership",Business Analyst
+MCA,Mathematics,6.6,"Tableau,MySQL,Git,React",Research Assistant
+B.Tech,Information Technology,7.8,"Cloud Computing,Java,R,Kubernetes",Data Scientist
+M.Com,Civil,7.5,"JavaScript,Docker,PowerBI,Excel",Product Manager
+BCA,Marketing,7.2,"Excel,R,AutoCAD,Deep Learning",Marketing Manager
+M.Sc,Statistics,6.9,"Machine Learning,Python,CAD,CSS",Financial Analyst
+BA,Physics,9.0,"React,SQL,AutoCAD,MongoDB",Sales Representative
+MBA,Electronics,8.3,"AWS,Deep Learning,Python,MATLAB",DevOps Engineer
+M.Tech,Information Technology,7.9,"Azure,Python,Docker,Kubernetes",Data Scientist
+MBA,Finance,8.0,"Excel,PowerBI,Leadership,Data Analysis",Product Manager
+B.Sc,Electrical,7.4,"MATLAB,Machine Learning,SolidWorks,Project Management",Mechanical Engineer
+MCA,Computer Science,8.3,"SQL,Java,Python,C++,PostgreSQL",Software Developer
+B.Com,Marketing,6.5,"Communication,Sales,Digital Marketing,Research",Marketing Manager
+M.Tech,Computer Science,9.1,"Deep Learning,Cloud Computing,Tableau,Python",AI Engineer
+BA,Physics,7.2,"AutoCAD,C,Git,Project Management",Research Assistant
+BCA,Information Technology,8.8,"Node.js,Express,React,JavaScript",Full Stack Developer
+M.Sc,Data Science,9.0,"Python,R,Machine Learning,Statistics",Data Analyst
+MBA,Business Administration,7.7,"Leadership,Finance,Communication,Project Management",Business Analyst
+M.Tech,Information Technology,7.9,"Azure,Python,Docker,Kubernetes",Data Scientist
+MBA,Finance,8.0,"Excel,PowerBI,Leadership,Data Analysis",Product Manager
+B.Sc,Electrical,7.4,"MATLAB,Machine Learning,SolidWorks,Project Management",Mechanical Engineer
+MCA,Computer Science,8.3,"SQL,Java,Python,C++,PostgreSQL",Software Developer
+B.Com,Marketing,6.5,"Communication,Sales,Digital Marketing,Research",Marketing Manager
+M.Tech,Computer Science,9.1,"Deep Learning,Cloud Computing,Tableau,Python",AI Engineer
+BA,Physics,7.2,"AutoCAD,C,Git,Project Management",Research Assistant
+BCA,Information Technology,8.8,"Node.js,Express,React,JavaScript",Full Stack Developer
+M.Sc,Data Science,9.0,"Python,R,Machine Learning,Statistics",Data Analyst
+MBA,Business Administration,7.7,"Leadership,Finance,Communication,Project Management",Business Analyst
+M.Tech,Mechanical,8.5,"AutoCAD,SolidWorks,Excel,Project Management",Mechanical Engineer
+B.Com,Computer Science,6.9,"Java,Python,Git,SQL",Software Developer
+BA,Mathematics,7.8,"Statistics,R,Python,Machine Learning",Data Scientist
+MCA,Finance,8.1,"Excel,PowerBI,SQL,Data Analysis",Financial Analyst
+B.Sc,Physics,6.7,"MATLAB,C,Python,Electronics",Research Assistant
+MBA,Marketing,7.4,"SEO,Content Marketing,Social Media",Marketing Manager
+BCA,Computer Science,8.3,"JavaScript,React,Node.js,CSS",Front End Developer
+M.Tech,Civil,7.2,"AutoCAD,Project Management,Structural Analysis",Civil Engineer
+B.Com,Finance,7.5,"Accounting,Excel,Financial Reporting",Financial Analyst
+MCA,Information Technology,8.0,"Python,Data Analysis,Visualization",Data Analyst
+M.Sc,Computer Science,9.1,"Java,Algorithms,Machine Learning,Data Structures",Software Developer
+B.Sc,Electrical,6.8,"Circuit Design,Matlab,Embedded Systems",Electrical Engineer
+MBA,Human Resources,7.9,"Recruitment,Training,Employee Engagement",HR Manager
+M.Tech,Data Science,8.4,"Python,Deep Learning,MongoDB",Data Scientist
+B.Com,Marketing,7.2,"Market Research,Advertising,Communication",Marketing Executive
+BA,Economics,7.1,"Data Analysis,Statistics,MATLAB",Data Analyst
+MCA,Computer Science,8.2,"Java,Spring,Microservices,REST",Backend Developer
+BCA,Finance,7.9,"Financial Modeling,Excel,SQL",Financial Analyst
+M.Sc,Mathematics,8.5,"Statistics,R,Data Visualization",Data Scientist
+MBA,Operations,7.3,"Supply Chain,Logistics,Project Management",Operations Manager
+B.Tech,Computer Science,8.7,"C++,Java,Software Engineering",Software Developer
+MSc,Data Analytics,8.1,"SQL,Python,PowerBI,Machine Learning",Data Analyst
+B.Com,Information Systems,7.6,"Database Management,Excel,SQL",Database Administrator
+BA,Political Science,6.9,"Research,Data Analysis,Public Policy",Research Analyst
+MCA,Information Technology,8.3,"JavaScript,React,Node.js",Full Stack Developer
+B.Sc,Chemistry,7.0,"Laboratory Techniques,Data Analysis",Chemical Analyst
+M.Tech,Electronics,8.2,"VLSI,Embedded Systems,Microcontrollers",Electronics Engineer
+BCA,Computer Applications,7.7,"Software Development,Testing,Agile",Software Tester
+MBA,Marketing,7.8,"Digital Marketing,SEO,Content Creation",Marketing Specialist
+B.Com,Business Administration,7.0,"Accounting,Finance,Management",Business Analyst
+BA,History,6.8,"Research,Writing,Data Interpretation",Research Assistant
+M.Sc,Physics,8.4,"Quantum Mechanics,Data Analysis,Laboratory Work",Research Scientist
+B.Sc,Mathematics,7.2,"Algebra,Statistics,Data Science",Data Scientist
+MCA,Software Engineering,8.6,"Java,C#,Algorithms,System Design",Software Engineer
+BCA,Computer Science,7.9,"Databases,Programming,Cloud Computing",Cloud Engineer
+MBA,Finance,8.3,"Investment Analysis,Portfolio Management,Excel",Financial Analytics`
+M.Sc,Mathematics,8.5,"Statistics,R,Data Visualization",Data Scientist
+MBA,Operations,7.3,"Supply Chain,Logistics,Project Management",Operations Manager
+B.Tech,Computer Science,8.7,"C++,Java,Software Engineering",Software Developer
+MSc,Data Analytics,8.1,"SQL,Python,PowerBI,Machine Learning",Data Analyst
+B.Com,Information Systems,7.6,"Database Management,Excel,SQL",Database Administrator
+BA,Political Science,6.9,"Research,Data Analysis,Public Policy",Research Analyst
+MCA,Information Technology,8.3,"JavaScript,React,Node.js",Full Stack Developer
+B.Sc,Chemistry,7.0,"Laboratory Techniques,Data Analysis",Chemical Analyst
+M.Tech,Electronics,8.2,"VLSI,Embedded Systems,Microcontrollers",Electronics Engineer
+BCA,Computer Applications,7.7,"Software Development,Testing,Agile",Software Tester
+MBA,Marketing,7.8,"Digital Marketing,SEO,Content Creation",Marketing Specialist
+B.Com,Business Administration,7.0,"Accounting,Finance,Management",Business Analyst
+BA,History,6.8,"Research,Writing,Data Interpretation",Research Assistant
+M.Sc,Physics,8.4,"Quantum Mechanics,Data Analysis,Laboratory Work",Research Scientist
+B.Sc,Mathematics,7.2,"Algebra,Statistics,Data Science",Data Scientist
+MCA,Software Engineering,8.6,"Java,C#,Algorithms,System Design",Software Engineer
+BCA,Computer Science,7.9,"Databases,Programming,Cloud Computing",Cloud Engineer
+MBA,Finance,8.3,"Investment Analysis,Portfolio Management,Excel",Financial Analyst
+M.Tech,Computer Science,8.2,"Python,Java,SQL,Deep Learning",Data Scientist
+MBA,Marketing,7.8,"Communication,Project Management,SEO",Marketing Manager
+B.Sc,Mathematics,7.1,"R,Statistics,Excel",Data Analyst
+MCA,Information Technology,8.5,"JavaScript,Node.js,React",Full Stack Developer
+B.Com,Finance,7.6,"Accounting,Excel,Financial Analysis",Financial Analyst
+M.Tech,Mechanical,7.7,"CAD,SolidWorks,AutoCAD",Mechanical Engineer
+BA,Physics,6.9,"Data Analysis,Python,MATLAB",Research Assistant
+BCA,Computer Science,8.1,"Java,SQL,Spring Boot",Software Developer
+M.Sc,Data Science,9.0,"Python,R,Machine Learning",Data Scientist
+MBA,Business Administration,7.5,"Leadership,HR,Communication",HR Manager
+M.Tech,Electronics,8.4,"Embedded Systems,VLSI,Matlab",Electronics Engineer
+B.Com,Marketing,7.2,"Advertising,Digital Media,Research",Marketing Executive
+BA,Economics,7.0,"Statistics,R,Data Visualization",Data Analyst
+MCA,Finance,8.0,"Data Analysis,Excel,SAP",Financial Analyst
+B.Sc,Civil,6.8,"AutoCAD,Civil Software,Project Management",Civil Engineer
+MBA,Operations,7.7,"Supply Chain,Logistics,Management",Operations Manager
+BCA,Information Technology,8.3,"Cloud Computing,AWS,Docker",DevOps Engineer
+M.Tech,Computer Science,7.9,"Python,Machine Learning,TensorFlow",AI Engineer
+B.Com,Statistics,6.5,"Data Analysis,Excel,PowerBI",Data Analyst
+MCA,Software Engineering,8.7,"Java,C++,Agile",Software Developer
+B.Sc,Mathematics,7.0,"R,Python,Data Science",Data Scientist
+MBA,Finance,7.9,"Investment Analysis,Risk Management,Excel",Financial Analyst
+BA,Political Science,6.6,"Research,Public Policy,Data Analysis",Research Analyst
+M.Tech,Data Science,8.8,"Python,Deep Learning,Keras",Data Scientist
+B.Com,Business Administration,6.9,"Accounting,Finance,Leadership",Business Analyst
+BA,History,7.3,"Research,Writing,Data Interpretation",Research Assistant
+M.Sc,Physics,8.1,"Quantum Mechanics,Data Analysis",Research Scientist
+BCA,Computer Applications,7.5,"Web Development,JavaScript,HTML",Web Developer
+MBA,Marketing,8.0,"Digital Marketing,Content Creation,SEO",Marketing Specialist
+B.Tech,Computer Science,7.6,"Software Development,Python,Java",Software Developer
+MCA,Information Technology,7.8,"Cloud Computing,Docker,Kubernetes",DevOps Engineer
+B.Sc,Physics,6.7,"Data Acquisition,Lab Techniques",Research Assistant
+M.Com,Mathematics,7.1,"Statistics,Excel,Data Analysis",Statistician
+M.Tech,Electronics,8.3,"Signal Processing,Circuit Design",Electronics Engineer
+B.Ac,Marketing,7.4,"Brand Management,Market Research",Marketing Executive
+M.Sc,Mathematics,8.6,"Matlab,Simulations,Statistics",Data Scientist
+MBA,Human Resources,7.2,"Recruitment,Training,Employee Relations",HR Specialist
+B.Tech,Mechanical,7.5,"AutoCAD,Maintenance,Design",Mechanical Engineer
+MCA,Finance,7.9,"Financial Modeling,Investment Analysis",Financial Analyst
+B.Com,Marketing,6.8,"Advertising,Sales,Digital Marketing",Marketing Executive
+M.Sc,Data Science,8.4,"Machine Learning,Big Data,R",Data Scientist
+BA,Economics,7.0,"Macro Economics,Statistics,Data Visualization",Economist
+BCA,Information Technology,8.1,"Network Security,AWS,Python",Network Administrator
+MBA,Operations,7.7,"Project Management,Six Sigma,Logistics",Operations Manager
+B.Sc,Mathematics,7.9,"Data Mining,Python,Statistics",Data Analyst
+M.Tech,Computer Science,8.3,"Big Data,MapReduce,Hadoop",Data Engineer
+BA,English Literature,7.6,"Research,Writing,Editing",Content Writer
+M.Com,Finance,7.3,"Risk Assessment,Financial Planning",Financial Analyst
+BCA,Computer Science,7.8,"JavaScript,React,Node.js",Full Stack Developer
+MBA,Marketing,8.2,"Brand Strategy,Market Analysis,SEO",Marketing Manager
+M.Sc,Physics,8.0,"Data Analysis,Lab Research,Quantum Mechanics",Research Scientist
+BA,Business Administration,7.9,"Management,Finance,Statistics",Business Analyst
+MCA,Software Engineering,8.5,"Agile,Scrum,Java,C#",Software Developer
+B.Tech,Information Technology,7.7,"Cloud Computing,AWS,DevOps",Cloud Engineer
+M.Com,Marketing,7.1,"Social Media,Digital Advertising",Marketing Specialist
+B.Sc,Mathematics,6.9,"Statistics,Excel,R",Data Analyst
+MBA,Finance,7.6,"Investment Banking,Financial Management",Financial Manager
+M.Sc,Data Science,8.3,"Python,R,Machine Learning",Data Scientist
+BA,Economics,7.5,"Microeconomics,Data Analysis",Economist
+MCA,Information Technology,7.8,"Network Administration,Cybersecurity",Network Specialist
+B.Com,Marketing,7.2,"Product Marketing,Branding,Analytics",Marketing Executive
+M.Tech,Computer Science,8.0,"AI,and Deep Learning,Python",AI Engineer
+BA,Physics,6.7,"Experimental Physics,Data Collection",Research Assistant
+BCA,Computer Applications,7.4,"Web Development,PHP,JavaScript",Web Developer
+MBA,Human Resources,8.1,"Talent Acquisition,Employee Relations",HR Manager
+M.Sc,Mathematics,8.5,"Advanced Calculus,Statistical Methods",Mathematician
+M.Tech,Data Analytics,8.7,"Python,PowerBI,Tableau,SQL",Business Analyst
+B.Sc,Biotechnology,7.3,"PCR,Data Analysis,Lab Management",Research Scientist
+MBA,Sales,7.9,"CRM,Client Management,Negotiation",Sales Manager
+MCA,Cloud Computing,8.2,"AWS,Azure,Docker,Kubernetes",Cloud Engineer
+B.Tech,Electrical,7.4,"MATLAB,Electric Circuits,Simulation",Electrical Engineer
+M.Com,Accounting,7.8,"Tally,Financial Reporting,Taxation",Accountant
+B.Sc,Environmental Science,7.0,"GIS,Data Collection,Remote Sensing",Environmental Analyst
+MBA,HRM,8.1,"Recruitment,Compensation,Training",HR Specialist
+M.Tech,Artificial Intelligence,9.0,"TensorFlow,Python,Deep Learning",AI Developer
+BCA,Web Development,7.6,"HTML,CSS,JavaScript,React",Front End Developer
+M.Sc,Statistics,8.4,"R,SPSS,Data Modelling",Statistician
+BA,Journalism,6.8,"Content Writing,Editing,Research",Journalist
+MCA,Software Testing,7.9,"Selenium,JIRA,Automation",QA Engineer
+B.Com,Logistics,7.1,"Supply Chain,Inventory Management,Excel",Operations Manager
+M.Tech,Civil Engineering,7.5,"AutoCAD,Project Estimation,Construction",Civil Engineer
+B.Sc,Physics,7.2,"Data Acquisition,Instrumentation,Matlab",Lab Technician
+MBA,Marketing Strategy,8.3,"Market Research,Analytics,Branding",Marketing Strategist
+MCA,Technology Management,8.0,"Project Management,DevOps,Agile",Project Manager
+BCA,Software Development,7.7,"Java,Spring Boot,Microservices",Backend Developer
+B.Sc,Mathematics,7.9,"Machine Learning,Python,Data Visualization",Data Scientist
+MBA,Finance,7.6,"Financial Modelling,Risk Management,Excel",Financial Analyst
+BA,History,6.5,"Research,Archiving,Documentation",Archivist
+M.Sc,Chemistry,8.1,"Spectroscopy,Lab Analysis,Data Evaluation",Chemist
+B.Tech,Information Technology,7.3,"Networks,Security,Cloud",Network Engineer
+M.Com,Marketing,7.8,"Digital Marketing,SEO,Google Ads",Digital Marketer
+MCA,Data Science,8.7,"Python,R,Data Wrangling,AI",Data Analyst
+B.Sc,Botany,7.2,"Plant Identification,Microscopy,Data Collection",Botanist
+MBA,Operations Management,7.4,"Lean Six Sigma,Supply Chain,Leadership",Operations Executive
+M.Tech,Software Engineering,8.5,"C++,Java,DevOps",Software Engineer
+BCA,Network Administration,7.7,"Cisco,Firewall,Network Security",Network Administrator
+M.Sc,Geology,7.2,"Field Survey,Data Logging,Analysis",Geologist
+BA,Political Science,6.9,"Public Policy,Research,Analysis",Policy Analyst
+MCA,Machine Learning,8.8,"Python,TensorFlow,Deep Learning",ML Engineer
+B.Com,Finance,7.6,"Accounting,Excel,Financial Planning",Financial Planner
+M.Tech,Environmental Engineering,7.4,"GIS,Remote Sensing,Data Analysis",Environmental Engineer
+B.Sc,Zoology,7.1,"Data Collection,Field Study,Sample Analysis",Zoologist
+MBA,Sales Management,8.0,"Customer Relationship,Negotiation,Lead Generation",Sales Executive
+MCA,Big Data,8.3,"Hadoop,Spark,Data Management",Big Data Engineer
+B.Tech,Mechanical Engineering,7.6,"CAD,CAM,Project Planning",Mechanical Designer
+M.Sc,Physics,8.2,"Lab Research,Data Interpretation,Modelling",Researcher
+BCA,Mobile App Development,7.5,"Android,Java,Kotlin",App Developer
+MBA,Human Resource Management,7.9,"Training,Performance Management,Payroll",HR Manager
+M.Com,Taxation,7.3,"Income Tax,Filing,Documentation",Tax Consultant
+B.Sc,Microbiology,7.2,"Lab Techniques,Bioinformatics,Data Analysis",Microbiologist
+M.Tech,Computer Networks,8.1,"Routing,Network Security,TCP/IP",Network Engineer
+BA,Literature,6.8,"Critical Analysis,Writing,Editing",Content Writer
+MCA,Cybersecurity,8.4,"Ethical Hacking,Firewall Management,Data Protection",Security Analyst
+BCA,Database Administration,7.6,"SQL,Oracle,Performance Tuning",DB Administrator
+M.Sc,Pharmaceutical Science,7.5,"Drug Testing,Lab Work,Data Interpretation",Pharmacist
+MBA,Strategic Management,7.8,"Business Planning,Decision Making,Stakeholder Management",Strategy Consultant
+B.Tech,Civil Engineering,7.3,"Structural Design,Construction Management,AutoCAD",Project Engineer
+M.Com,Banking,7.4,"Financial Services,Customer Service,Compliance",Bank Officer
+B.Sc,Environmental Science,7.1,"Water Quality Testing,Data Logging,Environmental Policy",Environmental
+M.Tech,Robotics,8.8,"ROS,Python,C++,Machine Vision",Robotics Engineer
+MBA,Digital Marketing,7.9,"SEO,Google Ads,Content Creation",Digital Marketing Manager
+B.Sc,Environmental Science,7.5,"Climate Modeling,Data Analysis,GIS",Environmental Consultant
+MCA,Blockchain Technology,8.2,"Solidity,Smart Contracts,Web3.js",Blockchain Developer
+B.Tech,Cybersecurity,7.6,"Penetration Testing,Network Security,Cyber Threat Analysis",Security Analyst
+M.Com,Financial Analytics,7.7,"SAS,R,Financial Modeling",Financial Analyst
+B.Sc,Microbiology,7.1,"Culturing,Lab Tech,Statistical Analysis",Lab Technician
+MBA,Product Management,8.0,"Roadmapping,Agile,Stakeholder Engagement",Product Manager
+M.Tech,Artificial Intelligence,9.2,"TensorFlow,Deep Learning,Computer Vision",AI Researcher
+BCA,Mobile Development,7.8,"Android SDK,Kotlin,Flutter",Mobile App Developer
+M.Sc,Statistics,8.4,"SPSS,Data Mining,Statistical Modelling",Statistician
+BA,Communication,6.9,"Public Speaking,Content Development,Editing",Communication Specialist
+MCA,DevOps,8.3,"Docker,Kubernetes,CI/CD,Linux",DevOps Engineer
+B.Com,Supply Chain,7.4,"ERP,Inventory Management,Logistics",Supply Chain Analyst
+M.Tech,Civil Engineering,7.6,"BIM,Structural Design,AutoCAD",Civil Engineer
+B.Sc,Physics,7.0,"Lab Instruments,Data Analysis,Simulation",Physics Researcher
+MBA,Sales Management,8.1,"CRM,Negotiation,Pipeline Management",Sales Director
+MCA,Cloud Infrastructure,8.0,"AWS,Azure,Terraform",Cloud Engineer
+BCA,Full Stack Development,7.9,"JavaScript,Node.js,React,REST APIs",Full Stack Developer
+M.Sc,Machine Learning,9.0,"Python,Scikit-learn,Data Visualization",ML Engineer
+MBA,Operations,7.8,"Lean Six Sigma,Process Improvement,Project Management",Operations Manager
+BA,Political Science,6.7,"Legislative Research,Data Analytics,Public Policy",Policy Analyst
+M.Tech,Data Engineering,8.5,"Hadoop,Spark,Scala",Data Engineer
+B.Com,Human Resource Management,7.3,"Employee Relations,Training,HR Software",HR Generalist
+B.Sc,Biochemistry,7.1,"Lab Techniques,Data Analysis,Research",Biochemist
+MBA,Finance,8.2,"Portfolio Management,Wealth Administration",Financial Manager
+MCA,Software Architecture,8.4,"Design Patterns,Microservices,Docker",Software Architect
+B.Tech,Electrical,7.7,"Power Systems,Simulations,Control Systems",Electrical Engineer
+M.Sc,Mathematics,7.9,"Differential Equations,Probability,Data Analysis",Mathematician
+BA,Linguistics,6.8,"Syntax,Semantics,Language Modelling",Linguist
+M.Tech,Embedded Systems,8.6,"C,RTOS,Hardware Design",Firmware Engineer
+BCA,Game Development,7.4,"Unity,Unreal Engine,C#",Game Developer
+MBA,Marketing Analytics,7.8,"Google Analytics,R,Data Visualization",Marketing Analyst
+M.Sc,Physics,7.5,"Spectroscopy,Astrophysics,Research",Physicist
+B.Com,Taxation,7.2,"Tax Law,Financial Reporting,Compliance",Tax Consultant
+MCA,Artificial Intelligence,8.7,"Neural Networks,NLP,Python",AI Specialist
+B.Sc,Chemistry,7.0,"Chromatography,Lab Safety,Data Analysis",Chemical Analyst
+MBA,Entrepreneurship,8.1,"Business Planning,Fundraising,Marketing",Startup Founder
+M.Tech,Software Testing,7.9,"Selenium,Test Automation,Python",QA Engineer
+BCA,Database Management,7.6,"MySQL,PostgreSQL,Performance Tuning",Database Administrator
+M.Sc,Biology,7.3,"Genetics,Lab Research,Statistics",Biologist
+MBA,Supply Chain Management,7.7,"Inventory Control,Procurement,Logistics",Supply Chain Manager
+B.Tech,Mechanical Engineering,7.8,"SolidWorks,Manufacturing,Project Management",Mechanical Designer
+MCA,Network Security,8.0,"Firewall,IDS/IPS,Cybersecurity",Security Engineer
+B.Com,Financial Planning,7.5,"Budgeting,Investment,Portfolio Management",Financial Planner
+BA,History,6.9,"Archival,Research,Writing",Historian
+M.Sc,Data Science,8.4,"Python,Data Mining,Machine Learning",Data Scientist
+MBA,Consulting,7.9,"Business Analysis,Strategy,Client Engagement",Management Consultant
+B.Tech,Information Systems,7.6,"ERP,Database Systems,Software Implementation",Systems Analyst
+MCA,Cybersecurity,8.2,"Penetration Testing,Network Monitoring,Ethical Hacking",Security Analyst
+B.Sc,Geology,7.1,"Field Research,Data Logging,Mapping",Geologist
+MBA,Product Design,7.8,"UX/UI,Market Research,Prototyping",Product Designer
+M.Tech,AI & Robotics,8.8,"Python,C++,ROS,Machine Vision",Robotics Developer
+BCA,Web Development,7.3,"HTML,CSS,JavaScript,Vue.js",Front End Developer
+M.Sc,Environmental Science,7.5,"Remote Sensing,GIS,Data Analysis",Environmental Analyst
+MBA,Project Management,8.1,"Scrum,Agile,Stakeholder Management",Project Manager
+B.Com,Marketing,7.4,"Content Marketing,Analytics,SEO",Marketing Executive
+MCA,Full Stack Development,7.9,"JavaScript,Node.js,Angular",Full Stack Developer
+B.Sc,Physics,7.0,"Optics,Experimental Research,Matlab",Research Assistant
+MBA,Corporate Finance,7.7,"Financial Modelling,Risk Analysis,Valuation",Finance Manager
+M.Tech,Data Analytics,8.4,"R,Python,Visualization",Data Analyst
+BCA,Mobile Computing,7.6,"Android Development,Java,Kotlin",Mobile Developer
+M.Sc,Mathematics,7.8,"Numerical Methods,Statistics,Data Analysis",Data Scientist
+MBA,HR Analytics,7.9,"Statistical Analysis,Workforce Planning,Python",HR Analyst
+B.Tech,Software Development,7.5,"C#,ASP.NET,Microsoft SQL",Software Engineer
+B.Com,Logistics,7.0,"Supply Chain,Inventory,ERP",Logistics Coordinator
+MCA,AI & ML,8.7,"TensorFlow,Keras,Python",AI Engineer
+B.Sc,Statistics,7.3,"Data Science,R,Python",Data Scientist
+MBA,Operations Management,7.6,"Lean Six Sigma,Process Optimization",Operations Lead
+M.Tech,Embedded Systems,8.5,"Microcontrollers,C,RTOS",Firmware Developer
+BCA,Database Technologies,7.7,"SQL Server,Oracle,Data Warehousing",Database Specialist
+M.Sc,Chemistry,7.1,"Spectroscopy,Chromatography,Lab Work",Chemist
+MBA,Digital Strategy,8.0,"SEO,Content Marketing,Social Media",Digital Strategist
+M.Tech,Quantum Computing,8.8,"Qiskit,Python,Quantum Algorithms",Quantum Researcher
+MBA,Corporate Strategy,7.9,"Business Analysis,Competitive Analysis,Leadership",Strategy Consultant
+B.Sc,Marine Biology,7.4,"Field Research,Specimen Collection,Data Analysis",Marine Biologist
+MCA,Augmented Reality,8.3,"Unity,3D Modelling,C#",AR Developer
+B.Tech,Software Engineering,7.6,"Java,MVC,Spring Boot",Software Engineer
+M.Com,Business Analytics,7.7,"R,Excel,Predictive Modelling",Business Analyst
+BA,Anthropology,6.9,"Ethnographic Research,Data Analysis,Report Writing",Research Associate
+MBA,Digital Transformation,8.0,"Cloud Strategy,Change Management,Process Design",Digital Transformation Manager
+M.Tech,Embedded AI,9.1,"Python,C++,TensorFlow Lite",Embedded AI Engineer
+BCA,Frontend Development,7.8,"HTML,CSS,React,Webpack",Frontend Developer
+M.Sc,Neuroscience,8.5,"Neuroimaging,Data Analysis,Statistical Software",Neuroscientist
+BA,Philosophy,6.6,"Critical Thinking,Research,Writing",Academic Researcher
+MCA,Software Quality Assurance,8.1,"Automated Testing,Selenium,Bug Tracking",QA Engineer
+B.Com,International Business,7.3,"Trade Compliance,Market Research,Business Communication",International Analyst
+M.Tech,Geospatial Technology,7.5,"GIS,Remote Sensing,Spatial Analysis",GIS Analyst
+B.Sc,Astronomy,7.1,"Telescope Operation,Data Visualization,Math Modeling",Astronomer
+MBA,Customer Experience,7.9,"CX Strategy,Feedback Analysis,Process Improvement",Customer Experience Manager
+MCA,DevSecOps,8.2,"CI/CD,Security Automation,Cloud Security",DevSecOps Engineer
+BCA,Mobile UI/UX,7.6,"Sketch,Figma,User Testing",Mobile UX Designer
+M.Sc,Biostatistics,8.4,"SAS,R,Clinical Trial Analysis",Biostatistician
+MBA,Energy Management,7.8,"Renewable Energy,Policy Planning,Project Management",Energy Analyst
+B.Tech,Aerospace Engineering,7.3,"CFD,Simulation,Aerodynamics",Aerospace Engineer
+M.Com,Risk Management,7.0,"Financial Risk Modeling,Data Analysis,Compliance",Risk Analyst
+B.Sc,Bioinformatics,7.4,"Python,R,Gene Sequencing",Bioinformatics Specialist
+MBA,Supply Chain Analytics,7.7,"Logistics,SQL,Data Visualization",Supply Chain Analyst
+M.Tech,Smart Grid,8.6,"Power Systems,IoT,Automation",Smart Grid Engineer
+BCA,Big Data,8.1,"Hadoop,Spark,Python",Big Data Engineer
+M.Sc,Physics,7.8,"Experimental Physics,Data Processing,Modeling",Research Scientist
+BA,Cultural Studies,6.9,"Qualitative Analysis,Field Research,Writing",Culture Analyst
+MBA,Financial Technology,8.1,"Blockchain,Python,Regulatory Compliance",Fintech Analyst
+B.Tech,Chemical Engineering,7.5,"Process Engineering,MatLab,Simulation",Chemical Engineer
+MCA,Cyber Forensics,7.9,"Digital Forensics,Network Security,Python",Cyber Forensic Analyst
+B.Com,Marketing,7.2,"Brand Management,Social Media,Analytics",Marketing Analyst
+M.Sc,Geology,7.0,"Seismic Analysis,Field Survey,GIS",Geologist
+MBA,Product Analytics,8.3,"SQL,Data Analysis,A/B Testing",Product Analyst
+BCA,Cloud Security,8.0,"AWS Security,Intrusion Detection,Python",Cloud Security Engineer
+M.Tech,Renewable Energy,7.7,"Solar,Wind,Project Management",Renewable Energy Engineer
+B.Sc,Microbiology,7.4,"Lab Techniques,Data Collection,Bioinformatics",Microbiologist
+MBA,Leadership,7.6,"Team Management,Conflict Resolution,Communication",Team Lead
+MCA,Artificial Neural Networks,8.5,"Deep Learning,Python,Keras",AI Engineer
+B.Com,Corporate Communication,7.1,"Media Relations,Content Writing,Public Speaking",Communications Manager
+M.Sc,Environmental Engineering,7.3,"Waste Management,Data Analysis,Policy",Environmental Engineer
+BA,Economics,7.2,"Econometrics,Finance,Statistics",Economist
+MBA,Project Finance,7.9,"Financial Analysis,Modeling,Investment",Finance Manager
+B.Tech,Information Security,7.6,"Penetration Testing,Network Security,Firewall",Security Specialist
+MCA,Game Development,8.1,"Unity,C#,3D Modelling",Game Developer
+B.Sc,Animal Science,6.8,"Breeding,Field Research,Data Analysis",Animal Scientist
+MBA,Digital Analytics,7.8,"Google Analytics,SEO,Data Visualization",Digital Analyst
+M.Tech,Natural Language Processing,8.4,"Python,NLP,Machine Learning",NLP Engineer
+BCA,UI Design,7.5,"Photoshop,Illustrator,User Interface",UI Designer
+M.Sc,Mathematics,7.9,"Topology,Advanced Calculus,Statistical Analysis",Mathematician
+MBA,Operations Research,7.7,"Optimization,Data Modelling,Decision Analysis",Operations Analyst
+B.Tech,Mechanical Design,7.3,"CAD,SolidWorks,Prototyping",Design Engineer
+M.Com,Business Law,7.1,"Contracts,Legal Research,Compliance",Legal Advisor
+B.Sc,Geography,7.0,"GIS,Cartography,Spatial Analysis",Geographer
+MBA,Customer Analytics,8.2,"SQL,Data Analysis,Segmentation",Customer Insights Manager
+MCA,Big Data Analytics,8.5,"Hadoop,Python,Spark",Data Engineer
+BCA,Cloud Architecture,7.7,"AWS,Azure,Infrastructure Design",Cloud Architect
+M.Tech,Embedded Systems,8.0,"Microcontrollers,C,Circuit Design",Firmware Developer
+B.Sc,Chemistry,7.4,"Analytical Chemistry,Lab Techniques,Research",Chemist
+MBA,Brand Management,7.9,"Marketing Strategy,Advertising,Social Media",Brand Manager
+B.Tech,Civil,7.3,"Structural Engineering,Project Management,AutoCAD",Civil Engineer
+MCA,Mobile Development,7.6,"React Native,Swift,Android",Mobile Developer
+B.Com,Human Resources,7.2,"Recruitment,Payroll,Employee Engagement",HR Coordinator
+M.Sc,Biology,7.1,"Genetics,Ecology,Research",Biologist
+MBA,Sales Operations,7.7,"Forecasting,Pipeline Management,CRM",Sales Analyst
+B.Tech,Chemical Process,7.8,"Process Simulation,Lab Management,Quality Control",Process Engineer
+MCA,Cybersecurity,8.3,"Firewalls,VPN,Ethical Hacking",Security Analyst
+B.Sc,Physics,7.0,"Data Acquisition,Laboratory Work,Modelling",Research Assistant
+MBA,Risk Management,8.1,"Compliance,Financial Risk,Insurance",Risk Manager
+M.Tech,Computer Vision,8.7,"OpenCV,Python,Image Processing",CV Engineer
+BCA,Data Visualization,7.5,"Tableau,PowerBI,Excel",Data Visualization Specialist
+M.Sc,Environmental Science,7.4,"Climate Change,Data Analysis,Sustainability",Environmental Analyst
+MBA,Financial Planning,7.3,"Investment Strategy,Budgeting,Retirement Planning",Financial Planner
+B.Tech,Software Testing,7.7,"Automation,Manual Testing,Selenium",QA Engineer
+B.Com,Accounting,7.1,"Auditing,Tax Accounting,Bookkeeping",Accountant
+MCA,Artificial Intelligence,8.4,"Machine Learning,Python,TensorFlow",AI Developer
+B.Sc,Mathematics,7.2,"Statistics,Probability,Algebra",Statistician
+MBA,Operations Management,7.6,"Process Improvement,Six Sigma,Logistics",Operations Manager
+M.Tech,Renewable Energy,8.5,"Solar Power,Wind Energy,Energy Auditing",Renewable Energy Engineer
+MBA,Digital Marketing,7.9,"SEO,Content Writing,Social Media",Digital Manager
+B.Sc,Environmental Science,7.2,"GIS,Climate Modelling,Data Analysis",Environmental Analyst
+MCA,Cloud Computing,8.4,"AWS,Azure,Kubernetes,Docker",Cloud Engineer
+B.Tech,Cybersecurity,7.6,"Network Security,Penetration Testing,Firewalls",Security Analyst
+M.Com,Financial Planning,7.3,"Investment Analysis,Budgeting,Taxation",Financial Planner
+B.Sc,Microbiology,7.1,"Lab Techniques,Data Analysis,Sample Collection",Lab Technician
+MBA,Operations Management,7.8,"Supply Chain,Process Optimization,Lean Six Sigma",Operations Manager
+M.Tech,Artificial Intelligence,9.0,"TensorFlow,Python,Deep Learning",AI Specialist
+BCA,Mobile Development,7.5,"Android SDK,Kotlin,Flutter",Mobile App Developer
+M.Sc,Statistics,8.3,"R,SPSS,Data Visualisation",Statistician
+BA,Journalism,6.9,"Report Writing,Content Editing,Research",Journalist
+MCA,Software Testing,8.2,"Selenium,Manual Testing,Test Automation",QA Engineer
+B.Com,Marketing,7.0,"Market Research,Digital Advertising,Social Media",Marketing Analyst
+M.Tech,Civil Engineering,7.4,"AutoCAD,Structural Design,Project Management",Civil Engineer
+B.Sc,Physics,7.0,"Experimental Physics,Data Analysis,Simulation",Physicist
+MBA,Human Resources,7.7,"Employee Relations,Training,Recruitment",HR Manager
+M.Tech,Data Science,8.8,"Python,Machine Learning,Data Processing",Data Scientist
+BCA,Web Development,7.6,"HTML,JavaScript,CSS,React",Front End Developer
+M.Sc,Chemistry,7.2,"Analytical Chemistry,Material Testing,Lab Management",Chemist
+BA,History,6.8,"Archival Research,Writing,Data Interpretation",Archivist
+MBA,Finance,7.8,"Risk Analysis,Portfolio Management,Forecasting",Financial Analyst
+M.Tech,Robotics,8.4,"ROS,C++,Sensor Integration",Robotics Engineer
+B.Sc,Mathematics,7.1,"Calculus,Probability,Statistics",Mathematician
+BCA,SaaS Development,7.5,"Node.js,AWS,Microservices",SaaS Developer
+MCA,Big Data,8.0,"Hadoop,Spark,Scala",Big Data Engineer
+MBA,Product Management,7.9,"Product Strategy,Market Analysis,User Research",Product Manager
+B.Com,Accounting,7.3,"Tally,Taxation,Financial Reporting",Accountant
+M.Tech,Embedded Systems,7.8,"Firmware Development,C,Circuit Design",Firmware Engineer
+B.Sc,Biology,7.0,"Lab Research,Genetics,Data Processing",Biologist
+MBA,Sales,7.6,"Lead Generation,Negotiation,CRM",Sales Manager
+M.Tech,Computer Networks,8.1,"TCP/IP,Network Monitoring,Security",Network Engineer
+BCA,UI/UX Design,7.4,"Wireframing,Prototyping,Figma",UI Designer
+M.Sc,Pharmaceutical Science,7.7,"Drug Testing,Clinical Trials,Data Analysis",Pharmacist
+BA,Political Science,6.9,"Policy Analysis,Research,Reporting",Policy Analyst
+MCA,Cloud Security,8.3,"AWS Security,Network Monitoring,Compliance",Security Specialist
+B.Tech,Mechanical Engineering,7.5,"CAD,CAM,Manufacturing Processes",Mechanical Engineer
+MBA,Supply Chain,7.7,"Inventory Management,Logistics,ERP",Supply Chain Manager
+B.Sc,Chemistry,7.2,"Lab Analysis,Chromatography,Research",Chemist
+M.Tech,AI Research,8.5,"Deep Learning,Computer Vision,TensorFlow",AI Researcher
+BCA,Data Analytics,7.8,"SQL,Python,Tableau",Data Analyst
+M.Sc,Environmental Engineering,7.6,"Waste Management,Pollution Control,Regulation",Environmental Engineer
+MBA,Consulting,7.7,"Management Consulting,Business Analysis,Stakeholder Engagement",Consultant
+B.Tech,Industrial Engineering,7.4,"Process Improvement,Quality Control,Lean Manufacturing",Industrial Engineer

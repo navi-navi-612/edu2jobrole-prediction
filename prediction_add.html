@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Add Prediction - Edu2</title>
+<link rel="stylesheet" href="/static/css/style.css" />
+</head>
+<body>
+  <h2>Add New Job Role Prediction</h2>
+  <form id="predictionForm">
+
+    <label for="degree">Degree:</label>
+    <input type="text" id="degree" name="degree" required />
+
+    <label for="branch">Branch:</label>
+    <input type="text" id="branch" name="branch" required />
+
+    <label for="cgpa">CGPA:</label>
+    <input type="number" step="0.01" min="0" max="10" id="cgpa" name="cgpa" required />
+
+    <label for="predictionSkillInput">Skills (type skill and press Enter):</label>
+    <input type="text" id="predictionSkillInput" />
+    <div id="predictionSkillsTags" class="skills-tags"></div>
+
+    <button type="submit" class="predict-btn">Predict</button>
+  </form>
+
+  <div id="predictionResult" class="prediction-result" style="display:none;">
+    <div class="result-header">
+      <h4>Predicted Role: <span id="predictedRole"></span></h4>
+      <p>Confidence: <span id="predictionConfidence"></span>%</p>
+    </div>
+  </div>
+
+  <button onclick="location.href='/dashboard'">Back to Dashboard</button>
+
+  <script src="/static/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - EDU2JOB</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        min-height: 100vh;
+        padding: 20px;
+    }
+    .container {
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+    .dashboard-header-modern {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 28px;
+        background: linear-gradient(100deg, #7F53AC 0%, #647DEE 90%);
+        padding: 34px 30px 34px 30px;
+        border-radius: 24px;
+        margin-bottom: 42px;
+        box-shadow: 0 8px 32px rgba(68,68,120,0.11);
+    }
+    .dashboard-header-icon {
+        width: 80px; height: 80px;
+        border-radius: 50%;
+        background: linear-gradient(135deg, #43cea2, #185a9d 85%);
+        color: #fff;
+        display: flex; align-items: center; justify-content: center;
+        font-size: 2.8rem;
+        box-shadow: 0 0px 12px rgba(67,206,162,0.13);
+    }
+    .dashboard-header-title-group h1 {
+        font-size: 2.35rem; color: #fff; font-weight: 800;
+        margin-bottom: 7px; letter-spacing: 1px;
+        text-shadow: 0 2px 20px #647DEE44;
+    }
+    .dashboard-header-title-group p {
+        color: #e5e9fa; font-size: 1.13rem; margin: 0;
+        font-weight: 500; letter-spacing: 0.01em; opacity: 0.96;
+    }
+    .card-row {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: nowrap;
+        gap: 32px;
+        justify-content: center;
+        align-items: flex-start;
+        margin-top: 30px;
+        width: 100%;
+    }
+    .dashboard-card {
+        width: 320px !important;
+        height: 300px !important;
+        min-height: 300px !important;
+        max-height: 300px !important;
+        border-radius: 15px;
+        background: #fff;
+        box-shadow: 0 6px 28px rgba(140,140,170,0.08);
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+        justify-content: space-between !important;
+        padding: 26px 10px 22px 10px !important;
+        text-align: center !important;
+        transition: box-shadow 0.18s;
+        position: relative;
+    }
+    .card-avatar {
+        width: 60px;
+        height: 60px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 26px;
+        margin: 0 auto 17px auto;
+    }
+    .profile-avatar { background: linear-gradient(135deg, #667eea, #764ba2);}
+    .action-avatar { background: linear-gradient(135deg, #43cea2, #185a9d);}
+    .history-avatar { background: linear-gradient(135deg, #333333, #707070);}
+    .card-content {
+        width: 100%;
+        flex: 1 1 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+    .profile-info h3, .action-info h3, .history-info h3 {
+        color: #333; font-size: 17.5px; font-weight: 700; margin-bottom: 8px;
+    }
+    .profile-info p, .action-info p, .history-info p {
+        color: #666; font-size: 13.7px; margin-bottom: 0; opacity: 0.97;
+    }
+    .btn, .dashboard-card .btn, .dashboard-card .btn-primary {
+        width: 190px !important;
+        display: inline-block !important;
+        padding: 12px 0 !important;
+        border-radius: 10px;
+        text-align: center;
+        font-size: 15px;
+        font-weight: 600;
+        border: none;
+        cursor: pointer;
+        background: linear-gradient(135deg, #667eea, #764ba2);
+        color: #fff;
+        margin-top: 22px !important;
+        margin-bottom: 3px !important;
+        text-decoration: none;
+    }
+    .btn:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 5px 15px rgba(102,126,234,0.19);
+    }
+    @media (max-width: 1000px) {
+        .card-row {
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+        }
+        .dashboard-card {
+            width: 97vw !important;
+            max-width: 380px !important;
+            min-width: unset !important;
+            margin-bottom: 18px;
+        }
+    }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <div class="dashboard-header-modern">
+            <span class="dashboard-header-icon">
+                <i class="fas fa-user-graduate"></i>
+            </span>
+            <div class="dashboard-header-title-group">
+                <h1>EDU2JOB Dashboard</h1>
+                <p>Your Personalized Career Companion</p>
+            </div>
+        </div>
+        <div class="card-row">
+            <!-- Profile Card -->
+            <div class="dashboard-card">
+                <div class="card-content">
+                    <div class="profile-avatar card-avatar">
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <div class="profile-info">
+                        <h3>Profile</h3>
+                        <p>View your profile details here</p>
+                    </div>
+                </div>
+                <a href="/profile" class="btn btn-primary">
+                    <i class="fas fa-eye"></i> View Full Profile
+                </a>
+            </div>
+            <!-- Add New Prediction Card -->
+            <div class="dashboard-card">
+                <div class="card-content">
+                    <div class="action-avatar card-avatar">
+                        <i class="fas fa-magic"></i>
+                    </div>
+                    <div class="action-info">
+                        <h3>Add New Prediction</h3>
+                        <p>Predict your next possible job role</p>
+                    </div>
+                </div>
+                <a href="/new-prediction" class="btn btn-primary">
+                    <i class="fas fa-plus"></i> Add New Prediction
+                </a>
+            </div>
+            <!-- Prediction History Card -->
+            <div class="dashboard-card">
+                <div class="card-content">
+                    <div class="history-avatar card-avatar">
+                        <i class="fas fa-history"></i>
+                    </div>
+                    <div class="history-info">
+                        <h3>Prediction History</h3>
+                        <p>View all your past job predictions</p>
+                    </div>
+                </div>
+                <a href="/history" class="btn btn-primary">
+                    <i class="fas fa-list"></i> View History
+                </a>
+            </div>
+        </div>
+    </div>
+    <script>
+    document.addEventListener("DOMContentLoaded", function() {
+        var name = localStorage.getItem("user_name") || "Name Not Set";
+        var email = localStorage.getItem("user_email") || "Email Not Set";
+        document.getElementById("userName").textContent = name;
+        document.getElementById("userEmail").textContent = email;
+    });
+    </script>
+</body>
+</html>

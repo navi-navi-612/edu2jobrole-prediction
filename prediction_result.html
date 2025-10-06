@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Career Match Result</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body { 
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); 
+            min-height: 100vh; margin:0; 
+        }
+
+        .main-content {
+            background: #fff; 
+            border-radius: 24px; 
+            padding: 44px 40px 36px 40px; 
+            max-width: 520px; 
+            margin: 62px auto; 
+            box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+        }
+
+        .career-match-box{
+            background: #e8f5e8; 
+            border-radius: 15px; 
+            border-left: 4px solid #28a745; 
+            margin-top:22px; 
+            padding:28px 28px 20px;
+        }
+
+        .title { 
+            color:#667eea; 
+            font-weight:800; 
+            font-size:26px; 
+            margin-bottom:0;
+        }
+
+        .star { 
+            color: #28a745; 
+            font-size:19px; 
+            margin-right:8px;
+        }
+
+        .match-role {
+            font-size:22px;
+            font-weight:700;
+            color:#23235a; 
+            margin:12px 0 10px;
+        }
+
+        .bar-bg {
+            width:100%;
+            max-width:380px;
+            height:18px;
+            background:#e1e5e9;
+            border-radius:9px;
+            overflow:hidden;
+        }
+
+        .bar-fill {
+            height:100%;
+            background:linear-gradient(90deg, #667eea, #764ba2);
+            transition:width 1.2s;
+            width:0;
+            border-radius:9px 0 0 9px;
+        }
+
+        .score {
+            margin-left:9px;
+            font-weight:600;
+            color:#764ba2;
+        }
+
+        .expln {
+            font-style:italic;
+            color:#4b507a;
+        }
+
+        .top-list {
+            padding-left:18px;
+            margin-top:6px;
+        }
+
+        .top-list li {
+            margin-bottom:7px;
+        }
+
+        .back-btn {
+            display:inline-block;
+            margin-bottom:20px;
+            background: linear-gradient(90deg,#43cea2,#764ba2 100%);
+            color:#fff;
+            border:none;
+            padding:11px 22px;
+            border-radius:13px;
+            font-size:15px;
+            font-weight:600;
+            cursor:pointer;
+        }
+
+        .back-btn:hover {
+            background: linear-gradient(90deg,#764ba2,#43cea2 100%);
+        }
+
+    </style>
+</head>
+<body>
+    <div class="main-content">
+        <button class="back-btn" onclick="window.location.href='/new-prediction'">&larr; Back to Prediction</button>
+        <div class="career-match-box" id="resultView">
+            <!-- Populated by JavaScript -->
+        </div>
+    </div>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const data = JSON.parse(sessionStorage.getItem("top_roles") || "[]");
+            const resultDiv = document.getElementById('resultView');
+            if(!data.length) {
+                resultDiv.innerHTML = "<div style='color:#666; font-size:18px;'>No prediction was found. Please try again from the prediction form.</div>";
+                return;
+            }
+            const main = data[0];
+            // Career Match View
+            let html = `<div class="title"><span class="star">&#11088;</span> Your Career Match</div>
+                        <div class="match-role">${main.role || "-"}</div>
+                        <div style="margin:12px 0 18px;">
+                            <b>Confidence Score</b> <span class="score">${main.confidence}%</span><div class="bar-bg"><div class="bar-fill" style="width:0;" id="cfvalue"></div></div>
+                            <div class='expln'>${main.explanation || ""}</div>
+                        </div>
+                        <div style='margin-top:20px;'><b>Top 3 Recommendations:</b><ol class="top-list">`;
+            data.forEach(r=>{
+                html += `<li><b>${r.role}</b> (${r.confidence}%): <span class="expln">${r.explanation}</span></li>`;
+            });
+            html += `</ol></div>`;
+            resultDiv.innerHTML=html;
+            // Animate bar
+            setTimeout(()=>{
+                document.getElementById("cfvalue").style.width = (main.confidence || 0) + "%";
+            }, 100);
+        });
+    </script>
+</body>
+</html>

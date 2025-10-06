@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Prediction History | EDU2JOB</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<style>
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg,#667eea,#764ba2);
+    min-height: 100vh; margin:0; padding:0;
+}
+.history-content {
+    background: rgba(255,255,255,0.97);
+    border-radius: 20px;
+    max-width: 900px;
+    margin: 60px auto 36px auto;
+    box-shadow: 0 15px 37px rgba(0,0,0,0.096);
+    padding: 40px 30px 35px 30px;
+}
+.history-title {
+    font-size: 1.75rem; color: #5638a4;
+    font-weight: 800; margin-bottom: 25px;
+    display: flex; align-items: center; gap: 12px;
+}
+.history-table-wrapper {
+    overflow-x: auto;
+}
+.history-table {
+    width: 100%;
+    min-width: 700px;
+    border-collapse: collapse;
+    background: #fff;
+    border-radius: 11px;
+}
+.history-table th, .history-table td {
+    padding: 13px 10px;
+    text-align: left;
+    font-size: 15px;
+    border-bottom: 1px solid #ece8fa;
+}
+.history-table th {
+    background: #f4f6ff;
+    color: #5233a0;
+    font-weight: 700;
+}
+.history-table tbody tr:last-child td { border-bottom: none; }
+.toggle-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: linear-gradient(90deg,#43cea2,#764ba2 100%);
+    color: #fff;
+    border: none;
+    padding: 11px 25px;
+    border-radius: 13px;
+    font-size: 15px; font-weight: 600;
+    margin: 13px 8px 26px 0;
+    cursor: pointer; 
+    box-shadow: 0 2px 9px rgba(102,126,234,0.09);
+    transition: background 0.2s;
+}
+.toggle-btn:hover { 
+    background: linear-gradient(90deg,#764ba2,#43cea2 100%); 
+}
+.visualize-section {
+    display: none;
+    transition: all 0.2s;
+    margin-top: 26px;
+}
+.charts-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 32px;
+}
+.chart-box {
+    background: #faf9ff;
+    border-radius: 18px;
+    box-shadow: 0 3px 15px rgba(102,126,234,0.07);
+    padding: 20px;
+    max-width: 350px;
+    min-width: 270px;
+    flex: 1 1 300px;
+}
+@media (max-width: 900px) {
+    .charts-row { flex-direction: column; align-items: center;}
+    .chart-box { max-width: 99vw;}
+}
+.slide-nav {
+    text-align: center;
+    margin: 16px 0 0 0;
+}
+</style>
+</head>
+<body>
+    <div class="history-content">
+        <button class="toggle-btn" onclick="window.location.href='/dashboard'">
+            <i class="fas fa-arrow-left"></i> Back to Dashboard
+        </button>
+        <div class="history-title"><i class="fas fa-history"></i> Prediction History</div>
+
+        <!-- Toggle Visualizations Button -->
+        <button class="toggle-btn" onclick="toggleVisualize()">
+            <i class="fas fa-chart-bar"></i> Show/Hide Visualizations
+        </button>
+
+        <!-- Table section -->
+        <div class="history-table-wrapper" id="historyTableContainer">
+            <table class="history-table" id="historyTable">
+                <thead>
+                    <tr>
+                        <th>Date</th>
+                        <th>Degree</th>
+                        <th>Major</th>
+                        <th>CGPA</th>
+                        <th>Skills</th>
+                        <th>Predicted Role</th>
+                        <th>Confidence</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody id="historyBody"></tbody>
+            </table>
+            <div class="slide-nav">
+                <button onclick="prevSlide()" id="prevBtn" disabled>Previous</button>
+                <button onclick="nextSlide()" id="nextBtn" disabled>Next</button>
+            </div>
+        </div>
+
+        <!-- Visualizations section (initially hidden) -->
+        <div id="visualizeSection" class="visualize-section">
+            <div class="charts-row">
+                <div class="chart-box">
+                    <canvas id="barChart"></canvas>
+                </div>
+                <div class="chart-box">
+                    <canvas id="pieChart"></canvas>
+                </div>
+            </div>
+        </div>
+    </div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script>
+let historyData = [];
+let pageSize = 3; // Show 5 rows per slide
+let currentPage = 0;
+
+async function loadPredictionHistory() {
+    const response = await fetch('/api/history');
+    historyData = await response.json();
+    currentPage = 0;
+    renderPage();
+}
+
+function renderPage() {
+    const tbody = document.getElementById('historyBody');
+    tbody.innerHTML = '';
+    const start = currentPage * pageSize;
+    const end = start + pageSize;
+    const pageItems = historyData.slice(start, end);
+
+    if (pageItems.length > 0) {
+        pageItems.forEach((pred, index) => {
+            const tr = document.createElement('tr');
+            tr.id = `row${pred.id}`;
+            [
+                pred.date,
+                pred.degree,
+                pred.major,
+                pred.cgpa,
+                pred.skills,
+                pred.predicted_role,
+                pred.confidence + '%'
+            ].forEach((item) => {
+                const td = document.createElement('td');
+                td.textContent = item;
+                tr.appendChild(td);
+            });
+
+            // Add Remove button cell
+            const removeTd = document.createElement('td');
+            const removeBtn = document.createElement('button');
+            removeBtn.textContent = "Remove";
+            removeBtn.style.background = "#f67280";
+            removeBtn.style.color = "#fff";
+            removeBtn.style.border = "none";
+            removeBtn.style.borderRadius = "8px";
+            removeBtn.style.padding = "5px 12px";
+            removeBtn.style.cursor = "pointer";
+
+            removeBtn.onclick = async function() {
+                if(confirm("Are you sure you want to delete this entry?")) {
+                    const response = await fetch(`/delete_prediction/${pred.id}`, { method: 'POST' });
+                    if (response.ok) {
+                        const idx = historyData.findIndex(h => h.id === pred.id);
+                        if(idx > -1) historyData.splice(idx,1);
+                        if (currentPage > 0 && (currentPage * pageSize) >= historyData.length) {
+                            currentPage--;
+                        }
+                        renderPage();
+                    } else {
+                        alert('Delete failed!');
+                    }
+                }
+            };
+
+            removeTd.appendChild(removeBtn);
+            tr.appendChild(removeTd);
+
+            tbody.appendChild(tr);
+        });
+    } else {
+        const tr = document.createElement('tr');
+        const td = document.createElement('td');
+        td.colSpan = 8;
+        td.textContent = "No predictions yet.";
+        tr.appendChild(td);
+        tbody.appendChild(tr);
+    }
+
+    // Update button state
+    document.getElementById("prevBtn").disabled = (currentPage === 0);
+    document.getElementById("nextBtn").disabled = (end >= historyData.length);
+}
+
+function prevSlide() {
+    if (currentPage > 0) {
+        currentPage--;
+        renderPage();
+    }
+}
+
+function nextSlide() {
+    if ((currentPage + 1) * pageSize < historyData.length) {
+        currentPage++;
+        renderPage();
+    }
+}
+
+// --- Visualizations ---
+let barChartInstance, pieChartInstance;
+
+function toggleVisualize() {
+    const visSec = document.getElementById('visualizeSection');
+    if (visSec.style.display === "" || visSec.style.display === "none") {
+        visSec.style.display = "block";
+        drawBothCharts();
+    } else {
+        visSec.style.display = "none";
+    }
+}
+
+async function drawBothCharts() {
+    const response = await fetch('/api/history/role-counts');
+    const data = await response.json();
+    // Bar
+    const barCtx = document.getElementById('barChart').getContext('2d');
+    if (barChartInstance) barChartInstance.destroy();
+    barChartInstance = new Chart(barCtx, {
+        type: 'bar',
+        data: {
+            labels: data.labels,
+            datasets: [{
+                label: 'Role Counts',
+                data: data.counts,
+                backgroundColor: "#764ba2"
+            }]
+        },
+        options: {
+            responsive: true,
+            plugins: {
+                legend: { display: false },
+                title: { display: true, text: 'Predicted Roles (Bar Chart)' }
+            }
+        }
+    });
+    // Pie
+    const pieCtx = document.getElementById('pieChart').getContext('2d');
+    if (pieChartInstance) pieChartInstance.destroy();
+    pieChartInstance = new Chart(pieCtx, {
+        type: 'pie',
+        data: {
+            labels: data.labels,
+            datasets: [{
+                label: 'Role Distribution',
+                data: data.counts,
+                backgroundColor: [
+                    "#764ba2", "#43cea2", "#ffb347", "#f67280", "#355c7d",
+                    "#36a2eb", "#a1c4fd", "#eaafc8", "#f7971e", "#84fab0"
+                ]
+            }]
+        },
+        options: {
+            responsive: true,
+            plugins: {
+                legend: { display: true, position: 'bottom' },
+                title: { display: true, text: 'Predicted Roles (Pie Chart)' }
+            }
+        }
+    });
+}
+
+document.addEventListener('DOMContentLoaded', loadPredictionHistory);
+</script>
+</body>
+</html>

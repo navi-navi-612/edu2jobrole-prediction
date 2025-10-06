@@ -1,0 +1,183 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="card">
+    <div class="card-header">
+        <h2>Profile Info</h2>
+    </div>
+    <div class="content">
+        <div class="tabs">
+            <button class="tab-btn active" onclick="openTab(event, 'profile')">Profile Info</button>
+            <button class="tab-btn" onclick="openTab(event, 'history')">Prediction History</button>
+            <button class="tab-btn" onclick="openTab(event, 'new_prediction')">Add New Prediction</button>
+        </div>
+
+        <div id="profile" class="tab-content active">
+            <form id="profileForm" method="POST" action="{{ url_for('profile') }}">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" value="{{ user_profile.name }}" required>
+                </div>
+                <div class="form-group">
+                    <label for="degree">Degree</label>
+                    <input type="text" id="degree" name="degree" value="{{ user_profile.degree }}" required>
+                </div>
+                <div class="form-group">
+                    <label for="major">Major/Specialization</label>
+                    <input type="text" id="major" name="major" value="{{ user_profile.major }}" required>
+                </div>
+                <div class="form-group">
+                    <label for="cgpa">CGPA</label>
+                    <input type="number" step="0.01" id="cgpa" name="cgpa" value="{{ user_profile.cgpa }}" required>
+                </div>
+                <div class="form-group">
+                    <label for="skills">Skills (comma separated)</label>
+                    <textarea id="skills" name="skills" required>{{ user_profile.skills }}</textarea>
+                </div>
+                <button type="submit" class="btn">Save Profile</button>
+            </form>
+        </div>
+
+        <div id="history" class="tab-content">
+            <h3>Prediction History</h3>
+            <table class="history-table">
+                <thead>
+                    <tr>
+                        <th>Date</th>
+                        <th>Predicted Role</th>
+                        <th>Confidence</th>
+                        <th>Details</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for prediction in prediction_history %}
+                    <tr>
+                        <td>{{ prediction.date_posted.strftime('%Y-%m-%d') }}</td>
+                        <td>{{ prediction.job_role }}</td>
+                        <td>{{ "%.2f"|format(prediction.confidence) }}%</td>
+                        <td>
+                            <button onclick="showPredictionDetails(this)" data-profile-data="{{ prediction.profile_data | tojson | safe }}">View</button>
+                        </td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+
+        <div id="new_prediction" class="tab-content">
+            <h3>Add New Prediction</h3>
+            <form id="addPredictionForm">
+                <div class="form-group">
+                    <label for="new_cgpa">CGPA</label>
+                    <input type="number" step="0.01" id="new_cgpa" name="new_cgpa" required>
+                </div>
+                <div class="form-group">
+                    <label for="new_degree">Degree</label>
+                    <input type="text" id="new_degree" name="new_degree" required>
+                </div>
+                <div class="form-group">
+                    <label for="new_major">Major</label>
+                    <input type="text" id="new_major" name="new_major" required>
+                </div>
+                <div class="form-group">
+                    <label for="new_skills">Skills (comma separated)</label>
+                    <textarea id="new_skills" name="new_skills" required></textarea>
+                </div>
+                <button type="submit" class="btn">Predict</button>
+            </form>
+            <p id="predictionMessage" class="popup-message"></p>
+        </div>
+    </div>
+</div>
+
+<script>
+    function openTab(evt, tabName) {
+        var i, tabcontent, tablinks;
+        tabcontent = document.getElementsByClassName("tab-content");
+        for (i = 0; i < tabcontent.length; i++) {
+            tabcontent[i].style.display = "none";
+        }
+        tablinks = document.getElementsByClassName("tab-btn");
+        for (i = 0; i < tablinks.length; i++) {
+            tablinks[i].className = tablinks[i].className.replace(" active", "");
+        }
+        document.getElementById(tabName).style.display = "block";
+        evt.currentTarget.className += " active";
+    }
+
+    document.getElementById('addPredictionForm').addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const form = e.target;
+        const formData = new FormData(form);
+
+        const response = await fetch('/api/predict', {
+            method: 'POST',
+            body: formData
+        });
+
+        const result = await response.json();
+        const messageEl = document.getElementById('predictionMessage');
+        if (result.success) {
+            messageEl.textContent = 'Prediction saved! Please reload to view history.';
+            messageEl.style.color = 'green';
+            form.reset();
+        } else {
+            messageEl.textContent = 'Error: ' + result.message;
+            messageEl.style.color = 'red';
+        }
+    });
+    
+    function showPredictionDetails(button) {
+        try {
+            const details = button.getAttribute('data-profile-data');
+            const parsedDetails = JSON.parse(details);
+            alert('Details:\nDegree: ${parsedDetails.degree}\nMajor: ${parsedDetails.major}\nCGPA: ${parsedDetails.cgpa}\nSkills: ${parsedDetails.skills}');
+        } catch (e) {
+            console.error("Error parsing JSON:", e);
+            alert("Error: Could not display details.");
+        }
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+        document.querySelector('.tab-btn').click();
+    });
+</script>
+<style>
+    .tabs {
+        display: flex;
+        justify-content: center;
+        margin-bottom: 20px;
+        border-bottom: 1px solid var(--border-color);
+    }
+    .tab-btn {
+        background: transparent;
+        border: none;
+        padding: 10px 20px;
+        font-size: 1rem;
+        cursor: pointer;
+        color: var(--subtle-text);
+        transition: color 0.2s;
+    }
+    .tab-btn.active {
+        color: var(--accent-color);
+        border-bottom: 2px solid var(--accent-color);
+    }
+    .tab-content {
+        display: none;
+        padding-top: 20px;
+    }
+    .tab-content.active {
+        display: block;
+    }
+    .history-table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 20px;
+    }
+    .history-table th, .history-table td {
+        border: 1px solid var(--border-color);
+        padding: 8px;
+        text-align: left;
+    }
+</style>
+{% endblock %}

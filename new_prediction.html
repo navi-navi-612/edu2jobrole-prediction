@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI Career Analysis</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            margin: 0;
+            padding: 0;
+        }
+        .main-content {
+            background: rgba(255,255,255,0.97);
+            border-radius: 24px;
+            padding: 44px 40px 36px 40px;
+            max-width: 660px;
+            margin: 62px auto;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.09);
+        }
+        .prediction-header {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+            margin-bottom: 32px;
+            justify-content: center;
+        }
+        .prediction-icon {
+            width: 62px;
+            height: 62px;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            border-radius: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 28px;
+            color: white;
+        }
+        .prediction-title h3 {
+            color: #333;
+            font-size: 25px;
+            font-weight: 800;
+            margin-bottom: 7px;
+        }
+        .prediction-title p {
+            color: #665e8f;
+            font-size: 15px;
+        }
+        .prediction-form {
+            display: flex;
+            flex-direction: column;
+            gap: 27px;
+        }
+        .form-row-2col {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 28px 28px;
+            /* first value row gap, second value column gap */
+        }
+        .form-col {
+            display: flex;
+            flex-direction: column;
+            gap: 19px;
+        }
+        .input-group {
+            display: flex;
+            flex-direction: column;
+            gap: 7px;
+            width: 100%;
+        }
+        .input-label {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            color: #333;
+            font-weight: 600;
+            font-size: 15px;
+        }
+        .modern-input, .modern-select, .skills-input {
+            width: 100%;
+            padding: 14px 20px;
+            border: 2px solid #e1e5e9;
+            border-radius: 13px;
+            font-size: 17px;
+            background: white;
+            transition: border-color 0.18s;
+            box-sizing: border-box;
+        }
+        .modern-input:focus, .modern-select:focus, .skills-input:focus {
+            outline: none;
+            border-color: #667eea;
+            box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.15);
+        }
+        .skills-input-container {
+            border: 2px solid #e1e5e9;
+            border-radius: 13px;
+            padding: 10px 14px 6px 14px;
+            background: white;
+            margin-top: 0;
+        }
+        .skills-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 9px;
+            margin-bottom: 6px;
+        }
+        .skills-tags .skill-tag {
+            background: #667eea;
+            color: #fff;
+            padding: 7px 13px;
+            border-radius: 20px;
+            font-size: 13px;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .remove-skill {
+            cursor: pointer;
+            font-weight: bold;
+            font-size: 17px;
+            margin-left: 8px;
+        }
+        .skills-input {
+            border: none;
+            outline: none;
+            font-size: 16px;
+            width: 90%;
+            padding: 6px 0;
+            background: transparent;
+        }
+        .skills-counter {
+            font-size: 12px;
+            color: #999;
+            text-align: right;
+            margin-top: 2px;
+        }
+        .input-error {
+            color: #dc3545;
+            font-size: 12px;
+            display: none;
+            margin-top: 3px;
+        }
+        .input-group.error .modern-input,
+        .input-group.error .modern-select,
+        .input-group.error .skills-input-container {
+            border-color: #dc3545;
+            box-shadow: 0 0 0 3px rgba(220, 53, 69, 0.07);
+        }
+        .input-group.error .input-error {
+            display: block;
+        }
+        .form-actions {
+            margin-top: 24px;
+        }
+        .predict-btn {
+            width: 100%;
+            padding: 18px;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: #fff;
+            border: none;
+            border-radius: 15px;
+            font-size: 17px;
+            font-weight: 600;
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+            transition: box-shadow 0.18s, transform 0.18s;
+        }
+        .predict-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(102, 126, 234, 0.17);
+        }
+        .btn-content {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+        .btn-loader {
+            display: none;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+        .spinner {
+            width: 20px;
+            height: 20px;
+            border: 2px solid transparent;
+            border-top: 2px solid #667eea;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+        @keyframes spin { 0% { transform: rotate(0deg);} 100% { transform: rotate(360deg);} }
+        .prediction-result {
+            margin-top: 32px;
+            padding: 20px;
+            background: linear-gradient(135deg, #e8f5e8, #f0f8f0);
+            border-radius: 16px;
+            border-left: 4px solid #28a745;
+        }
+        .result-header {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 10px;
+        }
+        .result-header i {
+            color: #28a745;
+            font-size: 20px;
+        }
+        .result-header h4 {
+            color: #333;
+            font-size: 19px;
+            font-weight: 600;
+        }
+        .predicted-role {
+            font-size: 22px;
+            font-weight: 800;
+            color: #333;
+            margin-bottom: 18px;
+            text-align: center;
+        }
+        .confidence-bar-horizontal {
+            width: 100%;
+            max-width: 650px;
+            height: 22px;
+            background: #e1e5e9;
+            border-radius: 11px;
+            overflow: hidden;
+            margin-top: 10px;
+            margin-bottom: 8px;
+            box-shadow: 0 2px 8px rgba(102, 126, 234, 0.07);
+        }
+        .confidence-fill {
+            height: 100%;
+            background: linear-gradient(90deg, #667eea, #764ba2);
+            transition: width 1s cubic-bezier(0.2, 1, 0.22, 1);
+            width: 0%;
+            border-radius: 11px 0 0 11px;
+        }
+        .confidence-text-inline {
+            position: relative;
+            font-size: 18px;
+            font-weight: 600;
+            color: #764ba2;
+            left: 18px;
+            top: -34px;
+            background: rgba(255,255,255,0.93);
+            padding: 0 10px;
+            border-radius: 12px;
+            display: inline-block;
+        }
+        @media (max-width: 750px){
+            .main-content{max-width:97vw;padding:11px 4px;}
+            .form-row-2col { grid-template-columns: 1fr; gap:17px; }
+        }
+        .back-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: linear-gradient(90deg,#43cea2,#764ba2 100%);
+            color: #fff;
+            border: none;
+            padding: 11px 25px;
+            border-radius: 13px;
+            font-size: 15px; font-weight: 600;
+            margin-bottom: 26px;
+            cursor: pointer; box-shadow: 0 2px 9px rgba(102,126,234,0.09);
+            transition: background 0.2s;
+        }
+        .back-btn:hover { background: linear-gradient(90deg,#764ba2,#43cea2 100%); }
+    </style>
+</head>
+<body>
+    <div class="main-content">
+        <button class="back-btn" onclick="window.location.href='/dashboard'">
+            <i class="fas fa-arrow-left"></i> Back to Dashboard
+        </button>
+        <div class="prediction-header">
+            <div class="prediction-icon"><i class="fas fa-brain"></i></div>
+            <div class="prediction-title">
+                <h3>AI Career Analysis</h3>
+                <p>Get personalized career recommendations based on your profile</p>
+            </div>
+        </div>
+        <form id="careerPredictionForm" class="prediction-form" autocomplete="off">
+            <div class="form-row-2col">
+                <div class="form-col">
+                    <div class="input-group">
+                        <label class="input-label" for="predictionDegree"><i class="fas fa-graduation-cap"></i> Education Level</label>
+                        <select id="predictionDegree" class="modern-select" required>
+                            <option value="">Choose your degree</option>
+                            <option value="B.Tech">B.Tech - Bachelor of Technology</option>
+                            <option value="M.Tech">M.Tech - Master of Technology</option>
+                            <option value="B.Sc">B.Sc - Bachelor of Science</option>
+                            <option value="BCA">BCA - Bachelor of Computer Applications</option>
+                            <option value="MCA">MCA - Master of Computer Applications</option>
+                            <option value="MBA">MBA - Master of Business Administration</option>
+                        </select>
+                        <div id="degreeError" class="input-error"></div>
+                    </div>
+                    <div class="input-group">
+                        <label class="input-label" for="predictionMajor"><i class="fas fa-book-open"></i> Major/Specialization</label>
+                        <input type="text" id="predictionMajor" class="modern-input" placeholder="e.g. Computer Science" required>
+                        <div id="majorError" class="input-error"></div>
+                    </div>
+                </div>
+                <div class="form-col">
+                    <div class="input-group">
+                        <label class="input-label" for="predictionCGPA"><i class="fas fa-chart-line"></i> CGPA</label>
+                        <input type="number" id="predictionCGPA" class="modern-input" step="0.1" min="0" max="10" required>
+                        <div id="cgpaError" class="input-error"></div>
+                    </div>
+                    <div class="input-group">
+                        <label class="input-label" for="skillsInput"><i class="fas fa-tools"></i> Skills</label>
+                        <div class="skills-input-container">
+                            <div id="skillsTags" class="skills-tags"></div>
+                            <input type="text" id="skillsInput" class="skills-input modern-input" placeholder="Add a skill and press Enter" autocomplete="off">
+                            <div id="skillsCount" class="skills-counter"></div>
+                            <div id="skillsError" class="input-error"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="form-actions">
+                <button type="submit" class="predict-btn" id="predictBtn">
+                    <span class="btn-content">
+                        <i class="fas fa-magic"></i>
+                        <span class="btn-text">Predict My Career</span>
+                    </span>
+                    <div class="btn-loader" style="display: none;">
+                        <div class="spinner"></div>
+                        <span>Analyzing...</span>
+                    </div>
+                </button>
+            </div>
+            <div class="prediction-result" id="predictionResult" style="display: none;">
+                <div class="result-header">
+                    <i class="fas fa-star"></i>
+                    <h4>Your Career Match</h4>
+                </div>
+                <div class="result-content">
+                    <div class="predicted-role" id="predictedRole">-</div>
+                    <div style="width: 100%; max-width: 650px;">
+                        <div class="confidence-label" style="margin-bottom: 5px;">Confidence Score</div>
+                        <div class="confidence-bar-horizontal">
+                            <div class="confidence-fill" id="confidenceFill"></div>
+                        </div>
+                        <span class="confidence-text-inline" id="confidenceValue">-</span>
+                        <div id="explanation" style="margin-top: 15px; color: #444; font-style: italic;"></div>
+                        <div id="roleSuggestions"></div>
+                    </div>
+                </div>
+            </div>
+        </form>
+    </div>
+    <script>
+// HISTORY FUNCTION: remains unchanged
+function addPredictionToHistory({degree, major, cgpa, skills, predictedRole}) {
+    const date = new Date().toLocaleString();
+    const history = JSON.parse(localStorage.getItem("predictionHistory") || "[]");
+    history.unshift({date, degree, major, cgpa, skills, predictedRole: predictedRole || ""});
+    localStorage.setItem("predictionHistory", JSON.stringify(history));
+}
+
+document.addEventListener('DOMContentLoaded', function() {
+    initializeCareerPredictionForm();
+});
+
+function initializeCareerPredictionForm() {
+    let selectedSkills = [];
+    const form = document.getElementById('careerPredictionForm');
+    const degreeSelect = document.getElementById('predictionDegree');
+    const majorInput = document.getElementById('predictionMajor');
+    const cgpaInput = document.getElementById('predictionCGPA');
+    const skillsInput = document.getElementById('skillsInput');
+    const skillsTags = document.getElementById('skillsTags');
+    const submitBtn = document.getElementById('predictBtn');
+    const skillsContainer = document.querySelector('.skills-input-container');
+
+    function addSkill(skill) {
+        skill = skill.trim();
+        if (skill && !selectedSkills.includes(skill) && selectedSkills.length < 10) {
+            selectedSkills.push(skill);
+            renderSkillsTags();
+            updateSkillsCounter();
+            skillsInput.value = '';
+        }
+    }
+    function removeSkill(skill) {
+        const index = selectedSkills.indexOf(skill);
+        if (index > -1) {
+            selectedSkills.splice(index, 1);
+            renderSkillsTags();
+            updateSkillsCounter();
+        }
+    }
+    function renderSkillsTags() {
+        skillsTags.innerHTML = '';
+        selectedSkills.forEach(skill => {
+            const tag = document.createElement('span');
+            tag.className = 'skill-tag';
+            tag.textContent = skill;
+            const removeBtn = document.createElement('span');
+            removeBtn.className = 'remove-skill';
+            removeBtn.innerHTML = '&times;';
+            removeBtn.onclick = () => removeSkill(skill);
+            tag.appendChild(removeBtn);
+            skillsTags.appendChild(tag);
+        });
+    }
+    function updateSkillsCounter() {
+        const counter = document.getElementById('skillsCount');
+        if (counter) counter.textContent = selectedSkills.length;
+    }
+    if (skillsInput) {
+        skillsInput.addEventListener('keydown', function(e) {
+            if (e.key === 'Enter' || e.key === ',') {
+                e.preventDefault();
+                addSkill(this.value);
+            }
+        });
+        skillsInput.addEventListener('blur', function() {
+            if (this.value.trim()) {
+                addSkill(this.value);
+            }
+        });
+    }
+    if (skillsContainer && skillsInput) {
+        skillsContainer.addEventListener('click', function() {
+            skillsInput.focus();
+        });
+    }
+    function validateForm() {
+        let isValid = true;
+        document.querySelectorAll('.input-group').forEach(group => {
+            group.classList.remove('error');
+        });
+        if (!degreeSelect.value) {
+            showFieldError('degreeError', 'Please select your degree');
+            degreeSelect.closest('.input-group').classList.add('error');
+            isValid = false;
+        }
+        if (!majorInput.value.trim()) {
+            showFieldError('majorError', 'Please enter your major/specialization');
+            majorInput.closest('.input-group').classList.add('error');
+            isValid = false;
+        }
+        const cgpa = parseFloat(cgpaInput.value);
+        if (!cgpa || cgpa < 0 || cgpa > 10) {
+            showFieldError('cgpaError', 'Please enter a valid CGPA (0-10)');
+            cgpaInput.closest('.input-group').classList.add('error');
+            isValid = false;
+        }
+        if (selectedSkills.length === 0) {
+            showFieldError('skillsError', 'Please add at least one skill');
+            skillsContainer.closest('.input-group').classList.add('error');
+            isValid = false;
+        }
+        return isValid;
+    }
+    function showFieldError(errorId, message) {
+        const errorElement = document.getElementById(errorId);
+        if (errorElement) {
+            errorElement.textContent = message;
+            errorElement.style.display = 'block';
+        }
+    }
+
+    // UPDATED: Only redirect to result page on prediction
+    if (form) {
+        form.addEventListener('submit', async function(e) {
+            e.preventDefault();
+            if (!validateForm()) return;
+            const btnContent = submitBtn.querySelector('.btn-content');
+            const btnLoader = submitBtn.querySelector('.btn-loader');
+            btnContent.style.display = 'none';
+            btnLoader.style.display = 'flex';
+            submitBtn.disabled = true;
+            try {
+                const formData = {
+                    degree: degreeSelect.value,
+                    major: majorInput.value.trim(),
+                    cgpa: parseFloat(cgpaInput.value),
+                    skills: selectedSkills.join(', ')
+                };
+                const response = await fetch('/api/predict-career', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(formData)
+                });
+                const result = await response.json();
+                if (result.success) {
+                    // Save result for result page
+                    sessionStorage.setItem("top_roles", JSON.stringify(result.top_roles));
+                    // Save to history (main role only, for your history.html)
+                    addPredictionToHistory({
+                        degree: degreeSelect.value,
+                        major: majorInput.value.trim(),
+                        cgpa: parseFloat(cgpaInput.value),
+                        skills: selectedSkills.join(', '),
+                        predictedRole: result.top_roles && result.top_roles.length > 0 ? result.top_roles[0].role : ""
+                    });
+                    // Redirect to result view
+                    window.location.href = "prediction_result";
+                } else {
+                    throw new Error(result.message || 'Prediction failed');
+                }
+            } catch (error) {
+                alert('Sorry, there was an error processing your request. Please try again.');
+            } finally {
+                btnContent.style.display = 'flex';
+                btnLoader.style.display = 'none';
+                submitBtn.disabled = false;
+            }
+        });
+    }
+}
+</script>
+</body>
+</html>
